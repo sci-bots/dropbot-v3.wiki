@@ -1,6 +1,6 @@
 # DropBot v3 User Guide
 
-## Download and install [MicroDrop 2.7](https://www.dropbox.com/s/vmkdrcyfznxa1dp/MicroDrop-2.7-Windows-x86.exe?dl=1)
+## Download and install the [latest release of MicroDrop](https://github.com/sci-bots/microdrop/releases/latest)
 ## Enabling plugins
 ## Updating the DropBot firmware
 ## Attaching the camera
