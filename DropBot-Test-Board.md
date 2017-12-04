@@ -22,12 +22,12 @@ DMF chip covered by a liquid droplet and the top plate counter electrode.
 The test board may be loaded as shown below:
 
  1. Start with empty DropBot (i.e., no chip loaded).  
-    ![Empty DropBot](insert_test_board-00-small.jpg)  
+    ![Empty DropBot](test-board/insert-board-00-small.jpg)  
  2. Locate DropBot test board.  
-    ![Test board](insert_test_board-01-small.jpg)  
+    ![Test board](test-board/insert_board-01-small.jpg)  
  3. Push test board fully into DropBot chip-guide.  
-    ![Push test board fully into DropBot chip-guide](insert_test_board-02-small.jpg)  
+    ![Push test board fully into DropBot chip-guide](test-board/insert_board-02-small.jpg)  
  4. Insert spacer beneath DropBot chip-guide.  
-    ![Insert spacer beneath DropBot chip-guide](insert_test_board-03-small.jpg)  
+    ![Insert spacer beneath DropBot chip-guide](test-board/insert_board-03-small.jpg)  
  5. Push spacer fully into DropBot.  
-    ![Push spacer fully into DropBot](insert_test_board-04-small.jpg)  
+    ![Push spacer fully into DropBot](test-board/insert_board-04-small.jpg)  
