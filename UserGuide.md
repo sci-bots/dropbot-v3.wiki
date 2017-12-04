@@ -18,7 +18,7 @@ You should have received the following items with your DropBot kit:
 
 The first thing you should do is install the [latest release](https://github.com/sci-bots/microdrop/releases/latest) of MicroDrop (MicroDrop supports Windows 7/8/10). If you are using a Windows 7 computer, you will also need to install [this driver](https://www.pjrc.com/teensy/serial_install.exe).
 
-## Running system diagnostics
+## Run the on-board hardware diagnostic tests
 
 Once you have MicroDrop installed, the next thing you will want to do is test that your hardware arrived in a working state. Launch `MicroDrop` from the `Windows Start` menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
 
