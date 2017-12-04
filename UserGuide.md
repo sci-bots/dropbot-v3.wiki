@@ -2,17 +2,20 @@
 
 ## DropBot DB3-120 kit
 
+ <img align="right" src="db3-120-kit/db3-120-kit-small.png" />
+
 You should have received the following items with your DropBot kit:
 
-* DropBot DB3-120 instrument
-* [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board)
-* Device spacer
-* Webcam
-* Webcam holder
-* +12V power supply
-* USB A/B cable
-* Test tube with wash buffer
-* DMF chips
+1. DropBot DB3-120 instrument
+2. +12V power supply
+3. [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board)
+4. USB A/B cable
+5. 3x DMF chips
+6. Device spacer
+7. Webcam (not pictured)
+8. Webcam holder (not pictured)
+9. Test tube with wash buffer (not pictured)
+
 
 ## Install MicroDrop
 
