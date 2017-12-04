@@ -20,9 +20,14 @@ The first thing you should do is install the [latest release](https://github.com
 
 ## Running system diagnostics
 
-Once you have MicroDrop installed, the next thing you will want to do is test that your hardware has arrived in a working state. Launch `MicroDrop` from the Windows Start menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
+Once you have MicroDrop installed, the next thing you will want to do is test that your hardware arrived in a working state. Launch `MicroDrop` from the `Windows Start` menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
 
-The software will pop up a wizard showing you how to [insert the test board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot.
+The software will pop up a wizard showing you how to [insert the test board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot. These test confirm that:
+
+1. The high-voltage source is working.
+2. The feedback-sensing circuit is working.
+3. There are no short-circuits on any of the actuation channels.
+4. All actuation channels are functional.
 
 ## Attach the Webcam
 
