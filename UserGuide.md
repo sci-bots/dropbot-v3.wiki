@@ -2,22 +2,27 @@
 
 ## DropBot DB3-120 kit
 
-You should have received the following items with your DropBot:
+You should have received the following items with your DropBot kit:
 
+* DropBot DB3-120 instrument
 * [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board)
 * Device spacer
 * Webcam
 * Webcam holder
 * +12V power supply
 * USB A/B cable
+* Test tube with wash buffer
+* DMF chips
 
-## Download and install the [latest release of MicroDrop](https://github.com/sci-bots/microdrop/releases/latest)
+## Install MicroDrop
 
-Our software supports Windows 7/8/10.
+The first thing you should do is install the [latest release](https://github.com/sci-bots/microdrop/releases/latest) of MicroDrop (MicroDrop supports Windows 7/8/10). If you are using a Windows 7 computer, you will also need to install [this driver](https://www.pjrc.com/teensy/serial_install.exe).
 
-## Running system diagnostic tests
+## Running the system diagnostic test
 
-## Attach the Web cam
+Once you have MicroDrop installed, the next thing you will want to do is test that your hardware has arrived in a working state. Install the [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board) in your 
+
+## Attach the Webcam
 
 ## Insert a DMF chip
 
