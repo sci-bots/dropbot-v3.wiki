@@ -19,7 +19,15 @@ You should have received the following items with your DropBot kit:
 
 ## Install MicroDrop
 
-The first thing you should do is install the [latest release](https://github.com/sci-bots/microdrop/releases/latest) of MicroDrop (MicroDrop supports Windows 7/8/10). If you are using a Windows 7 computer, you will also need to install [this driver](https://www.pjrc.com/teensy/serial_install.exe).
+[**MicroDrop**](latest-microdrop) is a Windows app for programming and
+controlling the **DropBot** and the latest release can be downloaded
+**[here](latest-microdrop)**.
+
+**MicroDrop** currently supports **Windows 7/8/10.**
+
+**Note: If you are running Windows 7, you will also need to install
+[this driver](teensy-driver) before connecting the DropBot.**
+
 
 ## Run the on-board hardware diagnostic tests
 
@@ -42,3 +50,7 @@ The software will pop up a wizard showing you how to [insert the test board](Dro
 
 * [DropBot v3 pogo-pin mapping](https://gitlab.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/raw/master/pdf/120-channel%20pogo%20pin%20mapping.pdf)
 * SCI-BOTS 90-pin array v3 device mask: [svg](https://gitlab.com/sci-bots/90-pin-array.mask/uploads/044ebd075270e16e6b5e5af672c40bd6/sci-bots-90-pin-array-v3.svg) (for loading in MicroDrop), [dwg](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
+
+
+[latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
+[teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
