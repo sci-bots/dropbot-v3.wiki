@@ -2,36 +2,82 @@
 
 ## DropBot DB3-120 kit
 
+ <img align="right" src="db3-120-kit/db3-120-kit-small.png" />
+
 You should have received the following items with your DropBot kit:
 
-* DropBot DB3-120 instrument
-* [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board)
-* Device spacer
-* Webcam
-* Webcam holder
-* +12V power supply
-* USB A/B cable
-* Test tube with wash buffer
-* DMF chips
+1. DropBot DB3-120 instrument
+2. +12V power supply
+3. [Test board](/sci-bots/dropbot-v3/wiki/DropBot-Test-Board)
+4. USB A/B cable
+5. 3x DMF chips
+6. Device spacer
+7. Webcam (not pictured)
+8. Webcam holder (not pictured)
+9. Test tube with wash buffer (not pictured)
+
 
 ## Install MicroDrop
 
-The first thing you should do is install the [latest release](https://github.com/sci-bots/microdrop/releases/latest) of MicroDrop (MicroDrop supports Windows 7/8/10). If you are using a Windows 7 computer, you will also need to install [this driver](https://www.pjrc.com/teensy/serial_install.exe).
+[**MicroDrop**](latest-microdrop) is a Windows app for programming and
+controlling the **DropBot** and the latest release can be downloaded
+**[here](latest-microdrop)**.
+
+**MicroDrop** currently supports **Windows 7/8/10.**
+
+**Note: If you are running Windows 7, you will also need to install
+[this driver](teensy-driver) before connecting the DropBot.**
+
+
+## Connect DropBot
+
+ 1. Plug **+12V power supply** into **wall outlet**.
+ 2. Connect **+12V power supply** to **DropBot**.
+ 3. Connect **USB cable** between **PC** and **DropBot**.
+
+[![DropBot power and USB](db3-120-kit/dropbot-power-usb.small.png)](db3-120-kit/dropbot-power-usb.png)
+
 
 ## Run the on-board hardware diagnostic tests
 
-Once you have MicroDrop installed, the next thing you will want to do is test that your hardware arrived in a working state. Launch `MicroDrop` from the `Windows Start` menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
+<img align="right" src="diagnostics/run_all_tests.gif" style="height: 24em; padding-left: 20px;" />
 
-The software will pop up a wizard showing you how to [insert the test board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot. These test confirm that:
+Once you have [**MicroDrop installed**](#Install-MicroDrop) and have
+[**connected the DropBot**](#Connect-Dropbot), the next thing you will want to
+do is test that your hardware arrived in a working state:
 
-1. The high-voltage source is working.
-2. The feedback-sensing circuit is working.
-3. There are no short-circuits on any of the actuation channels.
-4. All actuation channels are functional.
+ 1. Launch `MicroDrop` from the `Windows Start` menu.
+ 2. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
+
+The software will pop up a wizard showing you how to [insert the test
+board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot.
+These tests confirm that:
+
+ 1. The high-voltage source is working.
+ 2. The feedback-sensing circuit is working.
+ 3. There are no short-circuits on any of the actuation channels.
+ 4. All actuation channels are functional.
+
+See below for an [example report][example-test-report]:
+
+[![Example test report](diagnostics/dropbot-example-diagnostics-report.png)][example-test-report]
+
 
 ## Attach the Webcam
 
 ## Insert a DMF chip
+
+The following steps are illustrated in the figure below (see
+[here](db3-120-kit/insert-chip.png) for a larger image):
+
+ 1. **Pick up DMF chip** by edges, being careful not to touch the surface.
+ 2. **Insert DMF chip** into front of DropBot, and;
+ 3. ...**push forward** until it hits the back of the **chip guide**.
+ 4. **Insert device spacer** *under* the **chip guide** surface.
+ 5. **Push device spacer** in as far as possible.
+
+[![](db3-120-kit/insert-chip.small.png)](db3-120-kit/insert-chip.png)
+
 
 ## Load liquid onto the chip
 
@@ -39,3 +85,8 @@ The software will pop up a wizard showing you how to [insert the test board](Dro
 
 * [DropBot v3 pogo-pin mapping](https://gitlab.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/raw/master/pdf/120-channel%20pogo%20pin%20mapping.pdf)
 * SCI-BOTS 90-pin array v3 device mask: [svg](https://gitlab.com/sci-bots/90-pin-array.mask/uploads/044ebd075270e16e6b5e5af672c40bd6/sci-bots-90-pin-array-v3.svg) (for loading in MicroDrop), [dwg](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
+
+
+[latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
+[teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
+[example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
