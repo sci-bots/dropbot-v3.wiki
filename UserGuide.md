@@ -40,14 +40,28 @@ controlling the **DropBot** and the latest release can be downloaded
 
 ## Run the on-board hardware diagnostic tests
 
-Once you have MicroDrop installed, the next thing you will want to do is test that your hardware arrived in a working state. Launch `MicroDrop` from the `Windows Start` menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
+<img align="right" src="diagnostics/run_all_tests.gif" style="height: 24em; padding-left: 20px;" />
 
-The software will pop up a wizard showing you how to [insert the test board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot. These test confirm that:
+Once you have [**MicroDrop installed**](#Install-MicroDrop) and have
+[**connected the DropBot**](#Connect-Dropbot), the next thing you will want to
+do is test that your hardware arrived in a working state:
 
-1. The high-voltage source is working.
-2. The feedback-sensing circuit is working.
-3. There are no short-circuits on any of the actuation channels.
-4. All actuation channels are functional.
+ 1. Launch `MicroDrop` from the `Windows Start` menu.
+ 2. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
+
+The software will pop up a wizard showing you how to [insert the test
+board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot.
+These tests confirm that:
+
+ 1. The high-voltage source is working.
+ 2. The feedback-sensing circuit is working.
+ 3. There are no short-circuits on any of the actuation channels.
+ 4. All actuation channels are functional.
+
+See below for an [example report][example-test-report]:
+
+[![Example test report](diagnostics/dropbot-example-diagnostics-report.png)][example-test-report]
+
 
 ## Attach the Webcam
 
@@ -63,3 +77,4 @@ The software will pop up a wizard showing you how to [insert the test board](Dro
 
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
+[example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
