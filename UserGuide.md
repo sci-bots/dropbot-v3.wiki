@@ -29,6 +29,15 @@ controlling the **DropBot** and the latest release can be downloaded
 [this driver](teensy-driver) before connecting the DropBot.**
 
 
+## Connect DropBot
+
+ 1. Plug **+12V power supply** into **wall outlet**.
+ 2. Connect **+12V power supply** to **DropBot**.
+ 3. Connect **USB cable** between **PC** and **DropBot**.
+
+[![DropBot power and USB](db3-120-kit/dropbot-power-usb.small.png)](db3-120-kit/dropbot-power-usb.png)
+
+
 ## Run the on-board hardware diagnostic tests
 
 Once you have MicroDrop installed, the next thing you will want to do is test that your hardware arrived in a working state. Launch `MicroDrop` from the `Windows Start` menu. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
