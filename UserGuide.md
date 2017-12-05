@@ -81,6 +81,8 @@ The following steps are illustrated in the figure below (see
 
 ## Load liquid onto the chip
 
+![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
+
 ## DMF chip specifications and sample mask
 
 * [DropBot v3 pogo-pin mapping](https://gitlab.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/raw/master/pdf/120-channel%20pogo%20pin%20mapping.pdf)
