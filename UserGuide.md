@@ -67,6 +67,18 @@ See below for an [example report][example-test-report]:
 
 ## Insert a DMF chip
 
+The following steps are illustrated in the figure below (see
+[here](db3-120-kit/insert-chip.png) for a larger image):
+
+ 1. **Pick up DMF chip** by edges, being careful not to touch the surface.
+ 2. **Insert DMF chip** into front of DropBot, and;
+ 3. ...**push forward** until it hits the back of the **chip guide**.
+ 4. **Insert device spacer** *under* the **chip guide** surface.
+ 5. **Push device spacer** in as far as possible.
+
+[![](db3-120-kit/insert-chip.small.png)](db3-120-kit/insert-chip.png)
+
+
 ## Load liquid onto the chip
 
 ## DMF chip specifications and sample mask
