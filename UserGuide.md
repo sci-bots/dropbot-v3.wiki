@@ -2,9 +2,10 @@
 
 ## DropBot DB3-120 kit
 
- <img align="right" src="db3-120-kit/db3-120-kit-small.png" />
+[<img align="right" src="db3-120-kit/db3-120-kit-small.png" />](db3-120-kit/db3-120-kit.png)
 
-You should have received the following items with your DropBot kit:
+You should have received the following items with your DropBot kit (see
+[here](db3-120-kit/db3-120-kit.png) for a larger image):
 
 1. DropBot DB3-120 instrument
 2. +12V power supply
