@@ -65,6 +65,14 @@ See below for an [example report][example-test-report]:
 
 ## Attach the Webcam
 
+Attach the **webcam** to the **DropBot** as shown below:
+
+![Webcam holder installation](db3-120-kit/webcam-holder-installation.gif)
+
+**Note:** For (optional) advanced control over webcam settings (e.g., fixed
+focus), download the **[Logitech Webcam Software][logitech-sw]** from the
+**[Logitech C920 support page][c920-support]**.
+
 ## Insert a DMF chip
 
 The following steps are illustrated in the figure below (see
@@ -92,3 +100,5 @@ The following steps are illustrated in the figure below (see
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
 [example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
+[c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
+[logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
