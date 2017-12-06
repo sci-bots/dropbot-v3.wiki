@@ -12,10 +12,9 @@ You should have received the following items with your DropBot kit:
 4. USB A/B cable
 5. 3x DMF chips
 6. Device spacer
-7. Webcam (not pictured)
-8. Webcam holder (not pictured)
-9. Test tube with wash buffer (not pictured)
-
+7. Webcam
+8. Webcam holder
+9. Test tube containing **0.1 M NaCl + 0.1% Tetronic 90-R4**
 
 ## Install MicroDrop
 
