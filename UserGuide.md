@@ -90,7 +90,12 @@ The following steps are illustrated in the figure below (see
 
 ## Load liquid onto the chip
 
-![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
+To load liquid on the DMF chip:
+
+ 1. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid].  
+    [![Load liquid screenshot](db3-120-kit/load-liquid-screenshot.png)][load-liquid]
+ 2. **Manually pipette ~6 uL of liquid** at **edge of top plate** over reservoir electrode.  
+    ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
 
 ## DMF chip specifications and sample mask
 
@@ -103,3 +108,4 @@ The following steps are illustrated in the figure below (see
 [example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
 [c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
 [logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
+[load-liquid]: https://www.youtube.com/watch?v=rteuugabQeg
