@@ -40,7 +40,7 @@ controlling the **DropBot** and the latest release can be downloaded
 
 ## Run the on-board hardware diagnostic tests
 
-<img align="right" src="diagnostics/run_all_tests.gif" style="height: 24em; padding-left: 20px;" />
+<img align="right" src="diagnostics/run_all_tests.gif" style="height: 320px; padding-left: 20px;" />
 
 Once you have [**MicroDrop installed**](#Install-MicroDrop) and have
 [**connected the DropBot**](#Connect-Dropbot), the next thing you will want to
@@ -65,6 +65,14 @@ See below for an [example report][example-test-report]:
 
 ## Attach the Webcam
 
+Attach the **webcam** to the **DropBot** as shown below:
+
+![Webcam holder installation](db3-120-kit/webcam-holder-installation.gif)
+
+**Note:** For (optional) advanced control over webcam settings (e.g., fixed
+focus), download the **[Logitech Webcam Software][logitech-sw]** from the
+**[Logitech C920 support page][c920-support]**.
+
 ## Insert a DMF chip
 
 The following steps are illustrated in the figure below (see
@@ -81,6 +89,8 @@ The following steps are illustrated in the figure below (see
 
 ## Load liquid onto the chip
 
+![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
+
 ## DMF chip specifications and sample mask
 
 * [DropBot v3 pogo-pin mapping](https://gitlab.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/raw/master/pdf/120-channel%20pogo%20pin%20mapping.pdf)
@@ -90,3 +100,5 @@ The following steps are illustrated in the figure below (see
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
 [example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
+[c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
+[logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
