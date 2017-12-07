@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+ - [DropBot DB3-120 kit](#dropbot-db3-120-kit)
+ - [Install MicroDrop](#install-microdrop)
+ - [Connect DropBot](#connect-dropbot)
+ - [Run the on-board hardware diagnostic tests](#run-the-on-board-hardware-diagnostic-tests)
+ - [Attach the Webcam](#attach-the-webcam)
+ - [Insert a DMF chip](#insert-a-dmf-chip)
+ - [Load liquid onto the chip](#load-liquid-onto-the-chip)
+ - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # DropBot v3 User Guide
 
 ## DropBot DB3-120 kit
