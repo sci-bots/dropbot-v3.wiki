@@ -1,3 +1,5 @@
+# DropBot v3 User Guide
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
@@ -12,8 +14,6 @@
  - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# DropBot v3 User Guide
 
 ## DropBot DB3-120 kit
 
