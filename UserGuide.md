@@ -49,6 +49,8 @@ do is test that your hardware arrived in a working state:
  1. Launch `MicroDrop` from the `Windows Start` menu.
  2. From the `Tools\DropBot` menu, select `Run all on-board self-tests`.
 
+**Note:** If you have any trouble connecting to the DropBot, please see the [[Troubleshooting]] guide.
+
 The software will pop up a wizard showing you how to [insert the test
 board](DropBot-Test-Board#loading-dropbot-test-board) into your DropBot.
 These tests confirm that:
