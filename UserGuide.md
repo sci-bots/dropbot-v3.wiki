@@ -1,10 +1,26 @@
 # DropBot v3 User Guide
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+ - [DropBot DB3-120 kit](#dropbot-db3-120-kit)
+ - [Install MicroDrop](#install-microdrop)
+ - [Connect DropBot](#connect-dropbot)
+ - [Run the on-board hardware diagnostic tests](#run-the-on-board-hardware-diagnostic-tests)
+ - [Attach the Webcam](#attach-the-webcam)
+ - [Insert a DMF chip](#insert-a-dmf-chip)
+ - [Load liquid onto the chip](#load-liquid-onto-the-chip)
+ - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## DropBot DB3-120 kit
 
- <img align="right" src="db3-120-kit/db3-120-kit-small.png" />
+[<img align="right" src="db3-120-kit/db3-120-kit-small.png" />](db3-120-kit/db3-120-kit.png)
 
-You should have received the following items with your DropBot kit:
+You should have received the following items with your DropBot kit (see
+[here](db3-120-kit/db3-120-kit.png) for a larger image):
 
 1. DropBot DB3-120 instrument
 2. +12V power supply
@@ -12,10 +28,9 @@ You should have received the following items with your DropBot kit:
 4. USB A/B cable
 5. 3x DMF chips
 6. Device spacer
-7. Webcam (not pictured)
-8. Webcam holder (not pictured)
-9. Test tube with wash buffer (not pictured)
-
+7. Webcam
+8. Webcam holder
+9. Test tube containing **0.1 M NaCl + 0.1% Tetronic 90-R4**
 
 ## Install MicroDrop
 
@@ -91,7 +106,12 @@ The following steps are illustrated in the figure below (see
 
 ## Load liquid onto the chip
 
-![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
+To load liquid on the DMF chip:
+
+ 1. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid].  
+    [![Load liquid screenshot](db3-120-kit/load-liquid-screenshot.png)][load-liquid]
+ 2. **Manually pipette ~6 uL of liquid** at **edge of top plate** over reservoir electrode.  
+    ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
 
 ## DMF chip specifications and sample mask
 
@@ -104,3 +124,4 @@ The following steps are illustrated in the figure below (see
 [example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
 [c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
 [logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
+[load-liquid]: https://www.youtube.com/watch?v=rteuugabQeg
