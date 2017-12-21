@@ -115,8 +115,16 @@ To load liquid on the DMF chip:
 
 ## DMF chip specifications and sample mask
 
-* [DropBot v3 pogo-pin mapping](https://gitlab.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/raw/master/pdf/120-channel%20pogo%20pin%20mapping.pdf)
-* SCI-BOTS 90-pin array v3 device mask: [svg](https://gitlab.com/sci-bots/90-pin-array.mask/uploads/044ebd075270e16e6b5e5af672c40bd6/sci-bots-90-pin-array-v3.svg) (for loading in MicroDrop), [dwg](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
+The [DropBot `DB3-120` kit](#dropbot-db3-120-kit) includes sample DMF chips
+with a 90-pin electrode array configuration.
+
+  ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
+
+**More of these chips are available for sale from Sci-Bots (please contact
+sales@sci-bots.com for a quote)**
+
+Note that custom chips may also be used with the DropBot `DB3-120` system.
+Please see the [[DropBot DB3-120 chips]] specifications for more information.
 
 
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
