@@ -24,6 +24,9 @@ The main requirements for chips compatible with the DropBot `DB3-120` are:
 "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this document
 are to be interpreted as described in [RFC 2119](rfc2119).**
 
+------------------------------------------------
+
+**Please contact support@sci-bots.com for more information.**
 
 [1]: https://github.com/sci-bots/dropbot-v3/wiki/UserGuide#dmf-chip-specifications-and-sample-mask
 [dwg]: https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg
