@@ -34,9 +34,9 @@ You should have received the following items with your DropBot kit (see
 
 ## Install MicroDrop
 
-[**MicroDrop**](latest-microdrop) is a Windows app for programming and
+[**MicroDrop**][latest-microdrop] is a Windows app for programming and
 controlling the **DropBot** and the latest release can be downloaded
-**[here](latest-microdrop)**.
+**[here][latest-microdrop]**.
 
 **MicroDrop** currently supports **Windows 7/8/10.**
 
