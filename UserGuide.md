@@ -103,6 +103,9 @@ The following steps are illustrated in the figure below (see
 
 [![](db3-120-kit/insert-chip.small.png)](db3-120-kit/insert-chip.png)
 
+## Align webcam video to device drawing
+
+See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating how to register the webcam video to align with the device drawing in the DMF device user interface.
 
 ## Load liquid onto the chip
 
