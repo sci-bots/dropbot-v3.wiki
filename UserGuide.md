@@ -10,6 +10,7 @@
  - [Run the on-board hardware diagnostic tests](#run-the-on-board-hardware-diagnostic-tests)
  - [Attach the Webcam](#attach-the-webcam)
  - [Insert a DMF chip](#insert-a-dmf-chip)
+ - [Align webcam video to device drawing](#align-webcam-video-to-device-drawing)
  - [Load liquid onto the chip](#load-liquid-onto-the-chip)
  - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
 
