@@ -1,10 +1,11 @@
 # Digital Microfluidic chips for DropBot DB3-120
 
-While DMF chips are available for sale from Sci-Bots (please contact
-sales@sci-bots.com for a quote), custom chips may also be used with the DropBot
-`DB3-120` system.
+Sci-Bots sells general-purpose, 90-electrode chips for use with the DropBot
+`DB3-120` system (contact sales@sci-bots.com for a quote).
 
-Here is an example mask (click on image to download in AutoCAD `dwg` format):
+  ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
+
+Some users may also be interested in designing custom chips. Here is an example mask (click on image to download in AutoCAD `dwg` format):
 
   [![Example DMF chip mask](dmf-chips/example-mask.png)](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
 
