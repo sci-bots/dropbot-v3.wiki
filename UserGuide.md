@@ -42,7 +42,7 @@ controlling the **DropBot** and the latest release can be downloaded
 **MicroDrop** currently supports **Windows 7/8/10.**
 
 **Note: If you are running Windows 7, you will also need to install
-[this driver](teensy-driver) before connecting the DropBot.**
+[this driver][teensy-driver] before connecting the DropBot.**
 
 
 ## Connect DropBot
