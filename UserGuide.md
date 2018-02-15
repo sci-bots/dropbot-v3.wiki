@@ -31,7 +31,7 @@ You should have received the following items with your DropBot kit (see
 6. Device spacer
 7. Webcam
 8. Webcam holder
-9. Test tube containing **0.1 M NaCl + 0.1% Tetronic 90-R4**
+9. Test tube containing **0.1 M NaCl + 0.1% Tetronic 90R4**
 
 ## Install MicroDrop
 
@@ -119,6 +119,8 @@ To load liquid on the DMF chip:
  3. **Manually pipette ~6 uL of liquid** at the **edge of the top plate** over the reservoir electrode.  
     ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
 
+ **Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
+
 ## DMF chip specifications and sample mask
 
 The [DropBot `DB3-120` kit](#dropbot-db3-120-kit) includes sample DMF chips
@@ -129,7 +131,7 @@ with a 90-pin electrode array configuration.
 **More of these chips are available for sale from Sci-Bots (please contact
 sales@sci-bots.com for a quote)**
 
-Note that custom chips may also be used with the DropBot `DB3-120` system.
+**Note:** custom chips may also be used with the DropBot `DB3-120` system.
 Please see the [[DropBot DB3-120 chips]] specifications for more information.
 
 
