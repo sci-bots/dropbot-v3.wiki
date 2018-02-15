@@ -129,7 +129,7 @@ with a 90-pin electrode array configuration.
   ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
 
 **More of these chips are available for sale from Sci-Bots (please contact
-sales@sci-bots.com for a quote)**
+sales@sci-bots.com for a quote).**
 
 **Note:** custom chips may also be used with the DropBot `DB3-120` system.
 Please see the [[DropBot DB3-120 chips]] specifications for more information.
