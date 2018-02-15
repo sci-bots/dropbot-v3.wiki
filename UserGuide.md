@@ -12,6 +12,7 @@
  - [Insert a DMF chip](#insert-a-dmf-chip)
  - [Align webcam video to device drawing](#align-webcam-video-to-device-drawing)
  - [Load liquid onto the chip](#load-liquid-onto-the-chip)
+ - [Dispense, move, mix, and split droplets](#dispense-move-mix-and-split-droplets)
  - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -121,7 +122,7 @@ To load liquid on the DMF chip:
 
  **Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
 
-## Dispense, move, mix and split droplets
+## Dispense, move, mix, and split droplets
 
 Try out the basic droplet operations (dispense, move, mix, and split) by following along with [this][dispense-move-mix-and-split-screencasts] YouTube playlist.
 
