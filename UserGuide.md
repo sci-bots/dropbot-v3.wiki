@@ -124,7 +124,7 @@ To load liquid on the DMF chip:
 
 ## Dispense, move, mix, and split droplets
 
-Try out the basic droplet operations (dispense, move, mix, and split) by following along with [this][dispense-move-mix-and-split-screencasts] YouTube playlist.
+Try out the basic droplet operations (dispense, move, mix, and split) by following along with [this video playlist][dispense-move-mix-and-split-screencasts].
 
 ## DMF chip specifications and sample mask
 
