@@ -121,6 +121,10 @@ To load liquid on the DMF chip:
 
  **Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
 
+## Dispense, move, mix and split droplets
+
+Try out the basic droplet operations (dispense, move, mix, and split) by following along with [this][dispense-move-mix-and-split-screencasts] YouTube playlist.
+
 ## DMF chip specifications and sample mask
 
 The [DropBot `DB3-120` kit](#dropbot-db3-120-kit) includes sample DMF chips
@@ -141,3 +145,4 @@ Please see the [[DropBot DB3-120 chips]] specifications for more information.
 [c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
 [logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
 [load-liquid]: https://www.youtube.com/watch?v=rteuugabQeg
+[dispense-move-mix-and-split-screencasts]: https://www.youtube.com/playlist?list=PLIt-zp-hJBUE_vrqJAru6HLWtXAPULHTL
