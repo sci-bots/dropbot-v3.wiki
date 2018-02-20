@@ -1,7 +1,20 @@
 # Digital Microfluidic chips for DropBot DB3-120
 
 Sci-Bots sells general-purpose, 90-electrode chips for use with the DropBot
-`DB3-120` system (contact sales@sci-bots.com for a quote).
+`DB3-120` system (contact sales@sci-bots.com for a quote). Our chips are made with the following specifications:
+
+## Bottom plate:
+
+* 0.9 mm Soda Lime glass
+* High Reflective Chrome electrodes
+* Vapour-deposited Parylene-C dielectric coating (6 μm)
+* Spin-coated Fluoropel hydrophobic coating
+
+## Top plate:
+* 0.7 mm ITO-coated glass (8-12 ohms/sq)
+* Spin-coated Fluoropel 1104V hydrophobic coating
+
+There is a 180 um gap height between top and bottom plates
 
   ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
 
