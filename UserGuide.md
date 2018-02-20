@@ -59,7 +59,7 @@ controlling the **DropBot** and the latest release can be downloaded
 
 <img align="right" src="diagnostics/run_all_tests.gif" style="height: 320px; padding-left: 20px;" />
 
-Once you have [**MicroDrop installed**](#Install-MicroDrop) and have
+Once you have [**MicroDrop installed**](#install-microdrop) and have
 [**connected the DropBot**](#Connect-Dropbot), the next thing you will want to
 do is test that your hardware arrived in a working state:
 
