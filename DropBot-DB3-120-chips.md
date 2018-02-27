@@ -18,6 +18,8 @@ There is a 180 um gap height between top and bottom plates
 
   ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
 
+## Custom chips
+
 Some users may also be interested in designing custom chips. Here is an example mask (click on image to download in AutoCAD `dwg` format):
 
   [![Example DMF chip mask](dmf-chips/example-mask.png)](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
