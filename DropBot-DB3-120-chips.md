@@ -20,9 +20,9 @@ There is a 180 um gap height between top and bottom plates
 
 ## Custom chips
 
-Some users may also be interested in designing custom chips. Here is an example mask (click on image to download in AutoCAD `dwg` format):
+Some users may also be interested in designing custom chips.
 
-  [![Example DMF chip mask](dmf-chips/example-mask.png)](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
+### Chip design requirements
 
 The main requirements for chips compatible with the DropBot `DB3-120` are:
 
@@ -39,6 +39,15 @@ The main requirements for chips compatible with the DropBot `DB3-120` are:
 **Note: The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
 "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this document
 are to be interpreted as described in [RFC 2119][rfc2119].**
+### Reference chip design
+
+Here is an example mask (click on image to download in AutoCAD `dwg` format):
+
+  [![Example DMF chip mask](dmf-chips/example-mask.png)](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/sci-bots-90-pin-array.dwg)
+
+Here is the corresponding mapping of DropBot channels to electrodes on the reference mask:
+
+  ![Reference mask channel mapping](https://gitlab.com/sci-bots/90-pin-array.mask/raw/master/channel-mapping.png)
 
 ------------------------------------------------
 
