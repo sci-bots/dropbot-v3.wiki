@@ -74,7 +74,7 @@ DropBot v3 is built using the [Teensy 3.2 microcontroller](https://www.pjrc.com/
 ```
 10. Verify that you can connect to the DropBot by running the following command:
 ```
-   python -m dropbot.bin.self_test test system_info
+   python -m dropbot.bin.self_test test
 ```
 11. If the connection is successful, the first line of the output should be something like:
 ```
