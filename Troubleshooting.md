@@ -27,7 +27,7 @@ Before launching MicroDrop:
    ![Device Manager - USB serial device](troubleshooting/device-manager-com-port.png)
  - Verify 12V power supply cable is connected to DropBot.
 
-If difficulty connecting to the DropBot from MicroDrop persists after verifying all of the above items, see for potential issues.
+If difficulty connecting to the DropBot from MicroDrop persists after verifying all of the above items, see below for potential issues.
 
 ## Potential causes of DropBot connection failure
  
