@@ -70,8 +70,11 @@ DropBot v3 is built using the [Teensy 3.2 microcontroller](https://www.pjrc.com/
 8. You should see a progress bar quickly pop up when as firmware uploads followed by the message "Reboot OK". If so, you've confirmed that you can successfully program your Teensy microcontroller. Leave the "Teensy Loader" window open for the next step.
 9. Launch a "MicroDrop environment prompt" from the Windows Start menu and run the command:
 ```
-python -m dropbot.bin.upload
+    python -m dropbot.bin.upload
 ```
-
+10. Verify that you can connect to the DropBot by running the following command:
+```
+    python -m dropbot.bin.self_test test system_info
+```
 [dm]: https://support.microsoft.com/en-us/help/4026149/windows-open-device-manager
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
