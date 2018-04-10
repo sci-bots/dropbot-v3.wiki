@@ -76,5 +76,10 @@ DropBot v3 is built using the [Teensy 3.2 microcontroller](https://www.pjrc.com/
 ```
    python -m dropbot.bin.self_test test system_info
 ```
+11. If the connection is successful, the first line of the output should be something like:
+```
+   Successfully connected to dropbot on port COMXX
+```
+
 [dm]: https://support.microsoft.com/en-us/help/4026149/windows-open-device-manager
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
