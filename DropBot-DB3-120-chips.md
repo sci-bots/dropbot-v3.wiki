@@ -12,7 +12,7 @@ Sci-Bots sells general-purpose, 90-electrode chips for use with the DropBot
 
 ## Top plate:
 * 0.7 mm ITO-coated glass (8-12 ohms/sq)
-* Spin-coated Fluoropel 1104V hydrophobic coating
+* Spin-coated Fluoropel 1101V hydrophobic coating
 
 There is a 180 um gap height between top and bottom plates
 
