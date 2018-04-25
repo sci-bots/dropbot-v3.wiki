@@ -5,8 +5,6 @@
 ![Open the case](troubleshooting/open-case.png)
 
 2. Remove the 3 screws holding the DropBot electronics in place.
-
-![Remove the DropBot electronics](troubleshooting/remove-dropbot-electronics.png)
 3. Unplug the power connector.
 4. Remove the DropBot electronics.
 5. Swap the front panel board.
