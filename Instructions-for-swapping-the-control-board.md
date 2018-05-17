@@ -11,4 +11,6 @@
 3. Remove the control board and swap in the replacement. Note that you will need to swap the USB jumper cable to the new control board.
 4. Replace the 2 screws from Step 2.
 5. Re-attach the case lid and replace the 4 screws from Step 1.
-6. Try running the [on-board hardware diagnostics](UserGuide#run-the-on-board-hardware-diagnostic-tests).
+6. **(optional)** [Connect the DropBot](UserGuide#connect-dropbot) and manually flash firmware compatible with installed version of MicroDrop from the Windows Start menu:  
+     ![Manually flash DropBot firmware](troubleshooting/flash-dropbot-firmware.png)
+7. Try running the [on-board hardware diagnostics](UserGuide#run-the-on-board-hardware-diagnostic-tests).
