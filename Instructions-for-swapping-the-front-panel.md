@@ -14,9 +14,10 @@
 ![Electronics](troubleshooting/electronics-stack.png)
 ![Empty case](troubleshooting/empty-case.png)
 
-5. Remove the old front panel board and replace it with the new one.
+5. Gently remove the old front panel board from the rest of the electronics. Visually inspect the pins on all of the connectors to make sure that none of the pins are bent. Attach the new front panel board to the rest of the electronics.
 
 ![Front panel](troubleshooting/front-panel.png)
+![Electronics (no front panel)](troubleshooting/electronics-stack-no-front-panel.png)
 
 6. Put the DropBot electronics back in the case.
 7. Re-attach the JST power connector.
