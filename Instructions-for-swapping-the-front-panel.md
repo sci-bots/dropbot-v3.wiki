@@ -5,7 +5,10 @@
 ![Open the case](troubleshooting/open-case.png)
 
 2. Remove the 3 screws holding the DropBot electronics in place.
-3. Unplug the power connector.
+
+![Open the case](troubleshooting/remove-electronics.png)
+
+3. Disconnect the JST power connector.
 4. Remove the DropBot electronics.
 5. Swap the front panel board.
 6. Put the DropBot electronics back in the case.
