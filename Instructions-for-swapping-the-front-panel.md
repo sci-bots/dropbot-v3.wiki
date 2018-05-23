@@ -4,7 +4,7 @@
 
 ![Open the case](troubleshooting/open-case.png)
 
-2. Remove the 3 screws holding the DropBot electronics in place. Note that you don't have to remove the screws completely; just loosen them to the point that they are no longer gripping the metal case.
+2. Remove the 3 screws holding the DropBot electronics in place. Note that you don't have to remove the screws completely—just loosen them to the point that they are no longer gripping the metal case.
 
 ![Open the case](troubleshooting/remove-electronics.png)
 
@@ -20,6 +20,6 @@
 
 6. Put the DropBot electronics back in the case.
 7. Re-attach the JST power connector.
-8. Replace the 3 screws from Step 2.
+8. Tighten the 3 screws from Step 2.
 9. Re-attach the case lid and replace the 4 screws from Step 1.
 10. Try running the [on-board hardware diagnostics](UserGuide#run-the-on-board-hardware-diagnostic-tests).
