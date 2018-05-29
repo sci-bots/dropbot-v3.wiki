@@ -1,4 +1,8 @@
-**Warning! Make sure that you unplug the USB and power cables from the DropBot before opening the case.**
+## **Warning! Make sure that you unplug the USB and power cables from the DropBot before opening the case.**
+
+|Required tools|
+|--------------|
+| #2 Phillips head screw driver (with at least a 2 1/4" shaft)|
 
 1. Remove the 4 screws in the corners of the lid and detach the lid from the case.
 
