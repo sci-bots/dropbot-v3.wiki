@@ -7,6 +7,7 @@
 1. Remove the 4 screws in the corners of the lid and detach the lid from the case.
 
 ![Open the case](troubleshooting/open-case.png)
+![Remove screws](troubleshooting/remove-pcb-screws.gif)
 
 2. Remove the 3 screws holding the DropBot electronics in place. Note that you don't have to remove the screws completely—just loosen them to the point that they are no longer gripping the metal case.
 
