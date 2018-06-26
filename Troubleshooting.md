@@ -21,7 +21,6 @@ For example:
 
 Before launching MicroDrop:
 
- - **If you are running Windows 7**, you will need to install [this driver](teensy-driver) before connecting the DropBot.
  - Verify USB cable is connected between host computer and DropBot.
  - Upon connection of USB cable, verify at least one serial device is listed in Windows [Device Manager][dm]:  
    ![Device Manager - USB serial device](troubleshooting/device-manager-com-port.png)
