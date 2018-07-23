@@ -32,7 +32,7 @@ You should have received the following items with your DropBot kit (see
 6. Device spacer
 7. Webcam
 8. Webcam holder
-9. Test tube containing **0.1 M NaCl + 0.1% Tetronic 90R4**
+9. Test tube containing **PBS + 0.1% Tetronic 90R4**
 
 ## Install MicroDrop
 
