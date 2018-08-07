@@ -32,7 +32,7 @@ You should have received the following items with your DropBot kit (see
 6. Device spacer
 7. Webcam
 8. Webcam holder
-9. Two test tubes containing **(1) PBS + 0.1% Tetronic 90R4** and **(2) propylene glycol**
+9. Test tubes containing (1) **PBS + 0.1% Tetronic 90R4** and (2) **propylene glycol**
 
 ## Install MicroDrop
 
@@ -115,7 +115,7 @@ To load liquid on the DMF chip:
  3. **Manually pipette ~6 uL of liquid** at the **edge of the top plate** over the reservoir electrode.  
     ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
 
- **Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
+**Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
 
 ## Dispense, move, mix, and split droplets
 
