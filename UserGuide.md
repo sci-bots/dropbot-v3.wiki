@@ -32,7 +32,7 @@ You should have received the following items with your DropBot kit (see
 6. Device spacer
 7. Webcam
 8. Webcam holder
-9. Test tube containing **PBS + 0.1% Tetronic 90R4**
+9. Two test tubes containing **(1) PBS + 0.1% Tetronic 90R4** and **(2) propylene glycol**
 
 ## Install MicroDrop
 
@@ -40,11 +40,7 @@ You should have received the following items with your DropBot kit (see
 controlling the **DropBot** and the latest release can be downloaded
 **[here][latest-microdrop]**.
 
-**MicroDrop** currently supports **Windows 7/8/10.**
-
-**Note: If you are running Windows 7, you will also need to install
-[this driver][teensy-driver] before connecting the DropBot.**
-
+**MicroDrop** currently supports **Windows 10.**
 
 ## Connect DropBot
 
@@ -80,7 +76,6 @@ These tests confirm that:
 See below for an [example report][example-test-report]:
 
 [![Example test report](diagnostics/dropbot-example-diagnostics-report.png)][example-test-report]
-
 
 ## Attach the Webcam
 
@@ -138,7 +133,6 @@ sales@sci-bots.com for a quote).**
 
 **Note:** custom chips may also be used with the DropBot `DB3-120` system.
 Please see the [[DropBot DB3-120 chips]] specifications for more information.
-
 
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
