@@ -112,7 +112,7 @@ To load liquid on the DMF chip:
 
  1. **Enable realtime mode**. This allows you to control the actuation state of electrodes by left-clicking on electrodes in the device view.  
     ![Enable realtime mode](db3-120-kit/enable-realtime-mode.gif)
- 2. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid] by left-clicking on it with your mouse.  
+ 2. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid] by left-clicking on it with your mouse. Note that you may need to adjust the voltage depending on the liquid and the chip. Generally, it is best to start with a low voltage (e.g., 80-90V) and increase it as necessary. Using too high of a voltage can reduce the lifetime of the chip.
     [![Load liquid screenshot](db3-120-kit/load-liquid-screenshot.png)][load-liquid]
  3. **Manually pipette ~6 uL of liquid** at the **edge of the top plate** over the reservoir electrode.  
     ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
