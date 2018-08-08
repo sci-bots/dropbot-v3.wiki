@@ -33,8 +33,8 @@ You should have received the following items with your DropBot kit (see
 7. Webcam
 8. Webcam holder
 9. Test tubes containing:  
-  a) **PBS + 0.1% Tetronic 90R4:** This is a common aqueous “wash buffer” solution.  
-  b) **Propylene glycol:** This is our preferred liquid for testing and demonstrations. Proylene glycol has a high boiling point which means that it won’t evaporate as fast as aqueous liquids (i.e., you can move droplets for several hours before evaporation becomes a problem). It also has low surface tension making it easy to load into reservoirs and split. Finally, in our experience, DMF chips tend to last longer using propylene glycol relative to aqueous solutions (e.g., we experience less surface degradation and electrolysis). **Note:** propylene glycol is more viscous than water, so it tends to move more slowly.
+  a) **PBS + 0.1% Tetronic 90R4:** aqueous “wash buffer” solution.  
+  b) **Propylene glycol:** our preferred liquid for testing and demonstrations. It has a much lower evaporation rate relative to water which means that you can manipulate droplets for several hours before they become too small. It also has low surface tension making it easy to load into reservoirs and split. Finally, in our experience, chips tend to last longer using propylene glycol relative to aqueous solutions (e.g., we experience less surface degradation and electrolysis). **Note:** propylene glycol is more viscous than water, so it tends to move more slowly.
 
 ## Install MicroDrop
 
