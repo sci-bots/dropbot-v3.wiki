@@ -117,12 +117,39 @@ See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating
 | Auto route         | Hold `<alt>`, click on source electrode, and release on target electrode to automatically find a route between the source and target. | [![Auto route][auto-route]][auto-route]                         |
 | Adjust layer alpha | The alpha/opacity of each layer (e.g., connections, electrode shapes, labels) can be adjusted independently.                          | [![Adjust layer alpha][adjust-layer-alpha]][adjust-layer-alpha] |
 
+### Actuation parameters
+
+| Parameter                    | _Description_                                           |
+|------------------------------|---------------------------------------------------------|
+| ![Duration (s)][duration]    | Length of time (in seconds) to apply each actuation     |
+| ![Voltage (V)][voltage]      | Actuation voltage (in RMS voltage)                      |
+| ![Frequency (Hz)][frequency] | Actuation frequency (in Hz)                             |
+
+[duration]: program-electrode-actuation/duration.png
+[voltage]: program-electrode-actuation/voltage.png
+[frequency]: program-electrode-actuation/frequency.png
+[volume-threshold]: program-electrode-actuation/volume-threshold.png
+
+### _Route_ parameters
+
+| Parameter                           | _Description_                                                                                                             |
+|-------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| ![Repeat duration][repeat-duration] | Number of seconds to loop _cyclic_ routes                                                                                 |
+| ![Route repeats][route-repeats]     | Number of _times_ to loop _cyclic_ routes                                                                                 |
+| ![Trail length][trail-length]       | Number of consecutive electrodes to actuate along route, e.g., trail length of 2: ![Trail length example][trail-length-2] |
+
+[repeat-duration]: program-electrode-actuation/repeat-duration.png
+[route-repeats]: program-electrode-actuation/route-repeats.png
+[trail-length]: program-electrode-actuation/trail-length.png
+[trail-length-2]: program-electrode-actuation/trail-length-2.gif
+
 ### Notes
 
  - Electrodes actuations are only applied to DropBot when either:  
-   a) realtime mode is enabled (see below); or  
+   a) realtime mode is enabled (see below; note that _duration is ignored_); or  
    b) protocol is run by pressing the "play" button.
  - _**Routes**_ are only executed when the protocol is run by pressing the "play" button.
+   - Actuation duration is applied for _each_ actuation along route.
 
 ## Load liquid onto the chip
 
