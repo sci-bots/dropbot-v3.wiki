@@ -40,11 +40,7 @@ You should have received the following items with your DropBot kit (see
 controlling the **DropBot** and the latest release can be downloaded
 **[here][latest-microdrop]**.
 
-**MicroDrop** currently supports **Windows 7/8/10.**
-
-**Note: If you are running Windows 7, you will also need to install
-[this driver][teensy-driver] before connecting the DropBot.**
-
+**MicroDrop** currently supports **Windows 10.**
 
 ## Connect DropBot
 
@@ -80,7 +76,6 @@ These tests confirm that:
 See below for an [example report][example-test-report]:
 
 [![Example test report](diagnostics/dropbot-example-diagnostics-report.png)][example-test-report]
-
 
 ## Attach the Webcam
 
