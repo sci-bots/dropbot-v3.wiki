@@ -11,6 +11,7 @@
  - [Attach the Webcam](#attach-the-webcam)
  - [Insert a DMF chip](#insert-a-dmf-chip)
  - [Align webcam video to device drawing](#align-webcam-video-to-device-drawing)
+ - [Program electrode actuation](#program-electrode-actuation)
  - [Load liquid onto the chip](#load-liquid-onto-the-chip)
  - [Dispense, move, mix, and split droplets](#dispense-move-mix-and-split-droplets)
  - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
@@ -106,6 +107,23 @@ The following steps are illustrated in the figure below (see
 
 See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating how to register the webcam video to align with the device drawing in the DMF device user interface.
 
+## Program electrode actuation
+
+| Action             |                                                                                                                                       |                                           |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
+| Actuate electrodes | Click with left mouse button to toggle electrode on/off.                                                                              | ![Actuate electrodes][actuate-electrodes] |
+| Draw route         | Click and drag to draw route following mouse cursor.                                                                                  | ![Draw route][draw-route]                 |
+| Draw mix           | End a route at the starting point to draw a mixing route/cycle.                                                                       | ![Draw mix][draw-mix]                     |
+| Auto route         | Hold `<alt>`, click on source electrode, and release on target electrode to automatically find a route between the source and target. | ![Auto route][auto-route]                 |
+| Adjust layer alpha | The alpha/opacity of each layer (e.g., connections, electrode shapes, labels) can be adjusted independently.                          | ![Adjust layer alpha][adjust-layer-alpha] |
+
+### Notes
+
+ - Electrodes actuations are only applied to DropBot when either:  
+   a) realtime mode is enabled (see below); or  
+   b) protocol is run by pressing the "play" button.
+ - _**Routes**_ are only executed when the protocol is run by pressing the "play" button.
+
 ## Load liquid onto the chip
 
 To load liquid on the DMF chip:
@@ -143,3 +161,8 @@ Please see the [[DropBot DB3-120 chips]] specifications for more information.
 [logitech-sw]: https://download01.logi.com/web/ftp/pub/video/lws/lws280.exe
 [load-liquid]: https://www.youtube.com/watch?v=rteuugabQeg
 [dispense-move-mix-and-split-screencasts]: https://www.youtube.com/playlist?list=PLIt-zp-hJBUE_vrqJAru6HLWtXAPULHTL
+[actuate-electrodes]: program-electrode-actuation/actuate-electrodes.gif
+[draw-route]: program-electrode-actuation/draw-route.gif
+[draw-mix]: program-electrode-actuation/draw-mix.gif
+[auto-route]: program-electrode-actuation/auto-route.gif
+[adjust-layer-alpha]: program-electrode-actuation/adjust-layer-alpha.gif
