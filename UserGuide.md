@@ -141,6 +141,8 @@ To load liquid on the DMF chip:
 
 Try out the basic droplet operations (dispense, move, mix, and split) by following along with [this video playlist][dispense-move-mix-and-split-screencasts].
 
+[![][microdrop-youtube-playlist]][dispense-move-mix-and-split-screencasts]
+
 ## DMF chip specifications and sample mask
 
 The [DropBot `DB3-120` kit](#dropbot-db3-120-kit) includes sample DMF chips
@@ -166,3 +168,4 @@ Please see the [[DropBot DB3-120 chips]] specifications for more information.
 [draw-mix]: program-electrode-actuation/draw-mix.gif
 [auto-route]: program-electrode-actuation/auto-route.gif
 [adjust-layer-alpha]: program-electrode-actuation/adjust-layer-alpha.gif
+[microdrop-youtube-playlist]: program-electrode-actuation/microdrop-youtube-playlist.png
