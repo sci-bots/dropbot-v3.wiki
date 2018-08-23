@@ -109,13 +109,13 @@ See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating
 
 ## Program electrode actuation
 
-| Action             |                                                                                                                                       |                                           |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
-| Actuate electrodes | Click with left mouse button to toggle electrode on/off.                                                                              | ![Actuate electrodes][actuate-electrodes] |
-| Draw route         | Click and drag to draw route following mouse cursor.                                                                                  | ![Draw route][draw-route]                 |
-| Draw mix           | End a route at the starting point to draw a mixing route/cycle.                                                                       | ![Draw mix][draw-mix]                     |
-| Auto route         | Hold `<alt>`, click on source electrode, and release on target electrode to automatically find a route between the source and target. | ![Auto route][auto-route]                 |
-| Adjust layer alpha | The alpha/opacity of each layer (e.g., connections, electrode shapes, labels) can be adjusted independently.                          | ![Adjust layer alpha][adjust-layer-alpha] |
+| Action             |                                                                                                                                       | _(click for full-size image)_                                   |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------|
+| Actuate electrodes | Click with left mouse button to toggle electrode on/off.                                                                              | [![Actuate electrodes][actuate-electrodes]][actuate-electrodes] |
+| Draw route         | Click and drag to draw route following mouse cursor.                                                                                  | [![Draw route][draw-route]][draw-route]                         |
+| Draw mix           | End a route at the starting point to draw a mixing route/cycle.                                                                       | [![Draw mix][draw-mix]][draw-mix]                               |
+| Auto route         | Hold `<alt>`, click on source electrode, and release on target electrode to automatically find a route between the source and target. | [![Auto route][auto-route]][auto-route]                         |
+| Adjust layer alpha | The alpha/opacity of each layer (e.g., connections, electrode shapes, labels) can be adjusted independently.                          | [![Adjust layer alpha][adjust-layer-alpha]][adjust-layer-alpha] |
 
 ### Notes
 
