@@ -1,22 +1,24 @@
 # DropBot v3 User Guide
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
 
- - [DropBot DB3-120 kit](#dropbot-db3-120-kit)
- - [Install MicroDrop](#install-microdrop)
- - [Connect DropBot](#connect-dropbot)
- - [Run the on-board hardware diagnostic tests](#run-the-on-board-hardware-diagnostic-tests)
- - [Attach the Webcam](#attach-the-webcam)
- - [Insert a DMF chip](#insert-a-dmf-chip)
- - [Align webcam video to device drawing](#align-webcam-video-to-device-drawing)
- - [Program electrode actuation](#program-electrode-actuation)
- - [Load liquid onto the chip](#load-liquid-onto-the-chip)
- - [Dispense, move, mix, and split droplets](#dispense-move-mix-and-split-droplets)
- - [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
+<!-- vim-markdown-toc GFM -->
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+* [DropBot DB3-120 kit](#dropbot-db3-120-kit)
+* [Install MicroDrop](#install-microdrop)
+* [Connect DropBot](#connect-dropbot)
+* [Run the on-board hardware diagnostic tests](#run-the-on-board-hardware-diagnostic-tests)
+* [Attach the Webcam](#attach-the-webcam)
+* [Insert a DMF chip](#insert-a-dmf-chip)
+* [Align webcam video to device drawing](#align-webcam-video-to-device-drawing)
+* [Program electrode actuation](#program-electrode-actuation)
+    * [Actuation parameters](#actuation-parameters)
+    * [_Route_ parameters](#route_-parameters)
+    * [Actuation notes](#actuation-notes)
+* [Load liquid onto the chip](#load-liquid-onto-the-chip)
+* [Dispense, move, mix, and split droplets](#dispense-move-mix-and-split-droplets)
+* [DMF chip specifications and sample mask](#dmf-chip-specifications-and-sample-mask)
+
+<!-- vim-markdown-toc -->
 
 ## DropBot DB3-120 kit
 
@@ -143,7 +145,7 @@ See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating
 [trail-length]: program-electrode-actuation/trail-length.png
 [trail-length-2]: program-electrode-actuation/trail-length-2.gif
 
-### Notes
+### Actuation notes
 
  - Electrodes actuations are only applied to DropBot when either:  
    a) realtime mode is enabled (see below; note that _duration is ignored_); or  
