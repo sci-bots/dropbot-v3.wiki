@@ -136,7 +136,7 @@ See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating
 |-------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
 | ![Repeat duration][repeat-duration] | Number of seconds to loop _cyclic_ routes                                                                                 |
 | ![Route repeats][route-repeats]     | Number of _times_ to loop _cyclic_ routes                                                                                 |
-| ![Trail length][trail-length]       | Number of consecutive electrodes to actuate along route, e.g., trail length of 2: ![Trail length example][trail-length-2] |
+| ![Trail length][trail-length]       | Number of consecutive electrodes to actuate along route,<br />e.g., trail length of 2: ![Trail length example][trail-length-2] |
 
 [repeat-duration]: program-electrode-actuation/repeat-duration.png
 [route-repeats]: program-electrode-actuation/route-repeats.png
