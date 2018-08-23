@@ -112,12 +112,12 @@ To load liquid on the DMF chip:
 
  1. **Enable realtime mode**. This allows you to control the actuation state of electrodes by left-clicking on electrodes in the device view.  
     ![Enable realtime mode](db3-120-kit/enable-realtime-mode.gif)
- 2. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid] by left-clicking on it with your mouse.  
+ 2. **Actuate a reservoir electrode** [using the MicroDrop software][load-liquid] by left-clicking on it with your mouse. Note that you may need to adjust the voltage depending on the liquid and the chip. Generally, it is best to start with a low voltage (e.g., 80-90V) and increase it as necessary. Using too high of a voltage can reduce the lifetime of the chip.
     [![Load liquid screenshot](db3-120-kit/load-liquid-screenshot.png)][load-liquid]
  3. **Manually pipette ~6 uL of liquid** at the **edge of the top plate** over the reservoir electrode.  
     ![Load liquid onto the chip](db3-120-kit/load-liquid.gif)
 
- **Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
+**Note:** Liquids must have a sufficiently low surface tension to be loaded into reservoirs (e.g., the surface tension of pure water is too high to be drawn between the two hydrophobic plates). You can lower surface tension by adding surfactants (e.g., Tetronic 90R4). Reducing the surface tension also makes it easier to dispense/split drops.
 
 ## Dispense, move, mix, and split droplets
 
@@ -135,7 +135,6 @@ sales@sci-bots.com for a quote).**
 
 **Note:** custom chips may also be used with the DropBot `DB3-120` system.
 Please see the [[DropBot DB3-120 chips]] specifications for more information.
-
 
 [latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
