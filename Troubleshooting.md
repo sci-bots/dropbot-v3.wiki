@@ -7,6 +7,12 @@
   - [Potential causes of DropBot connection failure](#potential-causes-of-dropbot-connection-failure)
     - [12V power supply not connected or not functioning (i.e., `NoPower` error)](#12v-power-supply-not-connected-or-not-functioning-ie-nopower-error)
     - [Mismatch between MicroDrop plugin version and DropBot firmware](#mismatch-between-microdrop-plugin-version-and-dropbot-firmware)
+    - [Can't flash DropBot firmware](#cant-flash-dropbot-firmware)
+- [Unable to move liquid](#unable-to-move-liquid)
+  - [1. Check that realtime mode is enabled](#1-check-that-realtime-mode-is-enabled)
+  - [2. Try increasing the voltage](#2-try-increasing-the-voltage)
+  - [3. Check pogo-pin alignment](#3-check-pogo-pin-alignment)
+  - [4. Check the top plate](#4-check-the-top-plate)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -88,7 +94,7 @@ If you are unable to move liquid on your DropBot and it is passing the [hardware
 
 Make sure that the "Realtime mode" checkbox is ticked before actuating any electrodes. If this box is not ticked, the DropBot will not apply voltage to any of the electrodes.
 
-![image](https://github.com/sci-bots/dropbot-v3/wiki/db3-120-kit/enable-realtime-mode.gif)
+![image](db3-120-kit/enable-realtime-mode.gif)
 
 ## 2. Try increasing the voltage
 
@@ -98,13 +104,13 @@ Make sure that the "Realtime mode" checkbox is ticked before actuating any elect
 
 Check that you have good alignment between the pogo-pins and the contact pads on the device.
 
-![image](https://gitlab.com/sci-bots/support/uploads/f166d5cbfb211ec501b4ba220f8384fe/image.png)
+![image](troubleshooting/pogo-pin-alignment.png)
 
 ## 4. Check the top plate
 
 Check that there is a good connection across the top plate. You can use a multimeter to measure the conductivity between the two test points (x's) on the following image. It should be < 100 Ohms.
 
-![image](https://gitlab.com/sci-bots/support/uploads/7e1c72ad6b52afad62b6aa0857618216/image.png)
+![image](troubleshooting/top-plate-connection.png)
 
 [dm]: https://support.microsoft.com/en-us/help/4026149/windows-open-device-manager
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
