@@ -102,13 +102,13 @@ Make sure that the "Realtime mode" checkbox is ticked before actuating any elect
 
 ## 3. Check pogo-pin alignment
 
-Check that you have good alignment between the pogo-pins and the contact pads on the device.
+Check that you have good alignment between the pogo-pins and the contact pads on the device. You may need to make adjustment the chip position if the alignment is off.
 
 ![image](troubleshooting/pogo-pin-alignment.png)
 
 ## 4. Check the top plate
 
-Check that there is a good connection across the top plate. You can use a multimeter to measure the conductivity between the two test points (x's) on the following image. It should be < 100 Ohms.
+Check that there is a good connection across the top plate. To do this, you will need to remove the chip from the DropBot and use a multimeter to measure the conductivity between the two test points (x's) on the following image. It should be < 100 Ohms.
 
 ![image](troubleshooting/top-plate-connection.png)
 
