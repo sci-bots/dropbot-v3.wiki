@@ -98,7 +98,7 @@ Make sure that the "Realtime mode" checkbox is ticked before actuating any elect
 
 ## 2. Try increasing the voltage
 
-80 V is a conservative default to avoid damaging chips, but you may require a higher voltage depending on the dielectric thickness and the liquid you are trying to move. Try increasing the voltage in steps of 10 V (up to a maximum of 140V). You can adjust the default voltage under `Options\dropbot_plugin\Default voltage`.
+80V is a conservative default to avoid damaging chips, but you may require a higher voltage depending on the dielectric thickness and the liquid you are trying to move. Try increasing the voltage in steps of 10V (up to a maximum of 140V). You can adjust the default voltage under `Options\dropbot_plugin\Default voltage`.
 
 ## 3. Check pogo-pin alignment
 
