@@ -80,5 +80,31 @@ DropBot v3 is built using the [Teensy 3.2 microcontroller](https://www.pjrc.com/
    Successfully connected to dropbot on port COMXX
 ```
 
+# Unable to move liquid
+
+If you are unable to move liquid on your DropBot and it is passing the [hardware diagnostic tests](https://github.com/sci-bots/dropbot-v3/wiki/UserGuide#run-the-on-board-hardware-diagnostic-tests), please try the following steps.
+
+## 1. Check that realtime mode is enabled
+
+Make sure that the "Realtime mode" checkbox is ticked before actuating any electrodes. If this box is not ticked, the DropBot will not apply voltage to any of the electrodes.
+
+![image](https://github.com/sci-bots/dropbot-v3/wiki/db3-120-kit/enable-realtime-mode.gif)
+
+## 2. Try increasing the voltage
+
+80 V is a conservative default to avoid damaging chips, but you may require a higher voltage depending on the dielectric thickness and the liquid you are trying to move. Try increasing the voltage in steps of 10 V (up to a maximum of 140V). You can adjust the default voltage under `Options\dropbot_plugin\Default voltage`.
+
+## 3. Check pogo-pin alignment
+
+Check that you have good alignment between the pogo-pins and the contact pads on the device.
+
+![image](https://gitlab.com/sci-bots/support/uploads/f166d5cbfb211ec501b4ba220f8384fe/image.png)
+
+## 4. Check the top plate
+
+Check that there is a good connection across the top plate. You can use a multimeter to measure the conductivity between the two test points (x's) on the following image. It should be < 100 Ohms.
+
+![image](https://gitlab.com/sci-bots/support/uploads/7e1c72ad6b52afad62b6aa0857618216/image.png)
+
 [dm]: https://support.microsoft.com/en-us/help/4026149/windows-open-device-manager
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
