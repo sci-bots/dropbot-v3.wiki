@@ -41,8 +41,7 @@ You should have received the following items with your DropBot kit (see
 
 ## Install MicroDrop
 
-[**MicroDrop**][latest-microdrop] is a Windows app for programming and
-controlling the **DropBot** and the latest release can be downloaded
+MicroDrop is a Windows app for programming and controlling the **DropBot** and the latest release can be downloaded
 **[here][latest-microdrop]**.
 
 **MicroDrop** currently supports **Windows 10.**
@@ -179,13 +178,12 @@ with a 90-pin electrode array configuration.
 
   ![Sci-Bots 90-pin array v3](db3-120-kit/sci-bots-90-pin-array-v3.png)
 
-**More of these chips are available for sale from Sci-Bots (please contact
-sales@sci-bots.com for a quote).**
+**More of these chips are available for sale from the [Sci-Bots online store](https://shop.sci-bots.com).**
 
 **Note:** custom chips may also be used with the DropBot `DB3-120` system.
 Please see the [[DropBot DB3-120 chips]] specifications for more information.
 
-[latest-microdrop]: https://github.com/sci-bots/microdrop/releases/latest
+[latest-microdrop]: https://sci-bots.com/microdrop-releases/Setup.exe
 [teensy-driver]: https://www.pjrc.com/teensy/serial_install.exe
 [example-test-report]: diagnostics/dropbot-example-diagnostics-report.docx
 [c920-support]: http://support.logitech.com/en_us/product/hd-pro-webcam-c920/downloads
