@@ -8,7 +8,7 @@ Sci-Bots sells general-purpose, 90-electrode chips for use with the DropBot
 * 0.9 mm Soda Lime glass
 * High Reflective Chrome electrodes
 * Vapour-deposited Parylene-C dielectric coating (6 μm)
-* Spin-coated Fluoropel hydrophobic coating
+* Spin-coated Fluoropel 1101V hydrophobic coating
 
 ## Top plate:
 * 0.7 mm ITO-coated glass (8-12 ohms/sq)
