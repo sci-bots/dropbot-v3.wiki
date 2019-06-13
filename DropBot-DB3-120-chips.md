@@ -1,7 +1,7 @@
 # Digital Microfluidic chips for DropBot DB3-120
 
 Sci-Bots sells general-purpose, 90-electrode chips for use with the DropBot
-`DB3-120` system (contact sales@sci-bots.com for a quote). Our chips are made with the following specifications:
+`DB3-120` system (contact sales@sci-bots.com for a quote or visit our [online store](https://shop.sci-bots.com/product/90-pin-array-v3/)). Our chips are made with the following specifications:
 
 ## Bottom plate:
 
