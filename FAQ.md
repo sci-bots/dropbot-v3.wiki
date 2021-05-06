@@ -10,7 +10,7 @@ Without heating, in our experience evaporation does not tend to be a significant
 
 ## 2. What volumes of liquid can the DropBot handle?
 
-We've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Theoretically, the physics should scale beyond this range [1](1). as long as the aspect ratio between the electrode pitch and gap spacing remains close to 10:1.
+We've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Theoretically, the physics should scale beyond this range [[1]](#1). as long as the aspect ratio between the electrode pitch and gap spacing remains close to 10:1.
 
 On the low end, the limitations are (1) fabrication capabilities (how small can you fabricate electrodes and gaps between electrodes) and (2) evaporation (see [#1](#1-what-about-evaporation)). On the upper end, electrostatic driving forces should continue to scale, but gravity increasingly becomes a factor.
 
