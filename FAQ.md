@@ -6,15 +6,15 @@ Without heating, in our experience evaporation does not tend to be a significant
 
 * Remove DMF chips from the DropBot and place them in a humidified chamber when incubating for extended periods
 * Apply a wax barrier or gasket around the chip with small gaps at reservoir electrodes
-* Use silicone oil filler media. Moving droplets in oil can prevent evaporation, but at the expense of, e.g., potential crosstalk between drops through the oil, messiness, etc.
+* Use silicone oil filler media. Moving droplets in oil can prevent evaporation, but some of the downsides are potential crosstalk between drops through the oil (e.g., analytes partitioning into the oil phase), prevention of gas exchange for cell-based applications, general messiness, etc.
 
 ## 2. What volumes of liquid can the DropBot handle?
 
-I know that in our lab we've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Other labs have gone smaller and this really depends on your fabrication capabilities, evaporation considerations, etc.
+We've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Theoretically, the physics should scale beyond this range. On the smaller side, the biggest limitations are (1) fabrication capabilities (how small can you fabricate electrodes and gaps between electrodes) and (2) evaporation (see #1).
 
 ## 3. Is there a way to capture images or videos during experiments?
 
-MicroDrop does not currently support capturing video or images. As a workaround, you can disable you webcam in MicroDrop and use another application (e.g., Windows Camera) to record video.  Alternatively, you can use screen capture software (e.g., [OBS Studio](https://obsproject.com/) or [HyperCam](https://hyperionics.com/hc2/index.asp)) to record your screen while MicroDrop is running.
+MicroDrop does not currently support capturing video or images. As a workaround, you can disable you webcam in MicroDrop and use another application (e.g., Windows Camera) to record video.  Alternatively, you can use screen capture software (e.g., [OBS Studio](https://obsproject.com/), [HyperCam](https://hyperionics.com/hc2/index.asp)), or the [Windows Game bar](https://support.microsoft.com/en-us/windows/record-a-game-clip-on-your-pc-with-xbox-game-bar-2f477001-54d4-1276-9144-b0416a307f3c) to record your screen while MicroDrop is running.
 
 ## Failure modes
 
@@ -33,3 +33,7 @@ a. Protein fouling: any liquid containing proteins will eventually slow down as 
 b. Over voltage: if you use too high of a voltage, it can cause the surface of the chip to become more hydrophilic. This effect is less well understood (it's rarely mentioned in the literature), but we have a paper under review describing the issue in some detail. The effect seems to be related to the "contact angle saturation" phenomenon in electrowetting. One of the proposed mechanisms is that when the voltage exceeds the "voltage saturation limit", it can cause air ionization and/or charge injection at the three-phase contact line. In any case, the best way to avoid this problem is to use the lowest voltage you can get away with for any given liquid/operation. For example, you generally need a higher voltage to split/dispense drops, buy you can use a lower voltage for moving/mixing drops.
 
 If you are just doing protocol development and testing, we recommend using propylene glycol. Chips tend to last longer using propylene glycol relative to aqueous solutions (e.g., we experience less surface degradation and electrolysis). We've had some chips moving propylene glycol for for several months without any noticeable change in performance.
+
+## References
+
+1. [Fair, R. B. “Scaling Fundamentals and Applications of Digital Microfluidic Microsystems.” In Microfluidics Based Microsystems, edited by S. Kakaç, B. Kosoy, D. Li, and A. Pramuanjaroenkij, 285–304. NATO Science for Peace and Security Series A: Chemistry and Biology. Springer Netherlands, 2010.](https://doi.org/10.1007/978-90-481-9029-4_16)
