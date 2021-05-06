@@ -34,5 +34,5 @@ If you are just doing protocol development and testing, we recommend using propy
 
 ## References
 
-<a id="1">1.</a> [Fair, R. B. “Scaling Fundamentals and Applications of Digital Microfluidic Microsystems.” In Microfluidics Based Microsystems, edited by S. Kakaç, B. Kosoy, D. Li, and A. Pramuanjaroenkij, 285–304. NATO Science for Peace and Security Series A: Chemistry and Biology. Springer Netherlands, 2010.](https://doi.org/10.1007/978-90-481-9029-4_16)
-<a id="2">2.</a> Swyer, Ian, Ryan Fobel, and Aaron R. Wheeler. “Velocity Saturation in Digital Microfluidics.” Langmuir 35, no. 15 (April 16, 2019): 5342–52. https://doi.org/10.1021/acs.langmuir.9b00220.
+<a id="1">1.</a> Fair, R. B. “Scaling Fundamentals and Applications of Digital Microfluidic Microsystems.” In Microfluidics Based Microsystems, edited by S. Kakaç, B. Kosoy, D. Li, and A. Pramuanjaroenkij, 285–304. NATO Science for Peace and Security Series A: Chemistry and Biology. Springer Netherlands, 2010. https://doi.org/10.1007/978-90-481-9029-4_16  
+<a id="2">2.</a> Swyer, Ian, Ryan Fobel, and Aaron R. Wheeler. “Velocity Saturation in Digital Microfluidics.” Langmuir 35, no. 15 (April 16, 2019): 5342–52. https://doi.org/10.1021/acs.langmuir.9b00220
