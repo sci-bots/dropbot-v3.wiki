@@ -10,7 +10,9 @@ Without heating, in our experience evaporation does not tend to be a significant
 
 ## 2. What volumes of liquid can the DropBot handle?
 
-We've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Theoretically, the physics should scale beyond this range. On the smaller side, the biggest limitations are (1) fabrication capabilities (how small can you fabricate electrodes and gaps between electrodes) and (2) evaporation (see #1).
+We've worked with drops ranging from a couple of hundred nanoliters up to almost a milliliter. Theoretically, the physics should scale beyond this range [1](1). as long as the aspect ratio between the electrode pitch and gap spacing remains close to 10:1.
+
+On the low end, the limitations are (1) fabrication capabilities (how small can you fabricate electrodes and gaps between electrodes) and (2) evaporation (see [#1](#1-what-about-evaporation)). On the upper end, electrostatic driving forces should continue to scale, but gravity increasingly becomes a factor.
 
 ## 3. Is there a way to capture images or videos during experiments?
 
@@ -36,4 +38,4 @@ If you are just doing protocol development and testing, we recommend using propy
 
 ## References
 
-1. [Fair, R. B. “Scaling Fundamentals and Applications of Digital Microfluidic Microsystems.” In Microfluidics Based Microsystems, edited by S. Kakaç, B. Kosoy, D. Li, and A. Pramuanjaroenkij, 285–304. NATO Science for Peace and Security Series A: Chemistry and Biology. Springer Netherlands, 2010.](https://doi.org/10.1007/978-90-481-9029-4_16)
+<a id="1">1.</a> [Fair, R. B. “Scaling Fundamentals and Applications of Digital Microfluidic Microsystems.” In Microfluidics Based Microsystems, edited by S. Kakaç, B. Kosoy, D. Li, and A. Pramuanjaroenkij, 285–304. NATO Science for Peace and Security Series A: Chemistry and Biology. Springer Netherlands, 2010.](https://doi.org/10.1007/978-90-481-9029-4_16)
