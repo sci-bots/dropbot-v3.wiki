@@ -106,7 +106,7 @@ The following steps are illustrated in the figure below (see
 
 ## Align webcam video to device drawing
 
-See [this screencast](https://www.youtube.com/watch?v=XI_j5jalSiQ) demonstrating how to register the webcam video to align with the device drawing in the DMF device user interface.
+See [this screencast](https://www.youtube.com/watch?v=0e0wfvjSOM4) demonstrating how to register the webcam video to align with the device drawing in the DMF device user interface.
 
 ## Program electrode actuation
 
