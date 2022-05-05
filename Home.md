@@ -10,4 +10,4 @@ All hardware and software are open-source, subject to the [BSD-3-Clause license]
 
 If you have questions or feedback or would like to collaborate on the development of this project, please join our [community forum](https://forum.sci-bots.com). New users should checkout the [User Guide](https://github.com/sci-bots/dropbot-v3/wiki/UserGuide). If you're having problems with your DropBot, checkout the [Troubleshooting Guide](https://github.com/sci-bots/dropbot-v3/wiki/Troubleshooting).
 
-[![Sci-Bots logo](https://github.com/sci-bots/dropbot-v3/raw/master/png/sci-bots-logo.png)](https://sci-bots.com/dropbot)
+[![Sci-Bots logo](https://github.com/sci-bots/dropbot-v3/raw/main/docs/images/png/sci-bots-logo.png)](https://sci-bots.com/dropbot)
