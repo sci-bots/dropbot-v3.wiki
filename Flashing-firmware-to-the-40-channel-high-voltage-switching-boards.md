@@ -6,7 +6,7 @@ Add `avrdude` to the system path with the following terminal command:
 set PATH=%PATH%;%LOCALAPPDATA%\MicroDrop\app-3.1.3\app\share\platformio\packages\tool-avrdude
 ```
 
-Download the hv-switching-board-firmware-v0.10-twiboot.hex and eeprom-address32.hex files from [github](https://github.com/sci-bots/hv-switching-board-firmware/releases/tag/v0.10).
+Download the [hv-switching-board-firmware-v0.10-twiboot.hex](https://github.com/sci-bots/hv-switching-board-firmware/releases/download/v0.10/hv-switching-board-firmware-v0.10-twiboot.hex) and [eeprom-address32.hex](https://github.com/sci-bots/hv-switching-board-firmware/releases/download/v0.10/eeprom-address32.hex) files.
 
 Change to the directory where you downloaded the files using the cd command.
 
