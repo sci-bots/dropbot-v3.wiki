@@ -2,7 +2,7 @@
 
 This wiki contains documentation for the DropBot Digital Microfluidics (DMF) automation system. This is the latest generation DropBot instrument (v3) which makes many improvements over the previous hardware. These systems are available for purchase from [Sci-Bots](https://sci-bots.com/dropbot).
 
-[![DropBot v3](https://github.com/sci-bots/dropbot-v3/raw/main/docs/png/dropbot-v3.png)](https://sci-bots.com/dropbot)
+[![DropBot v3](https://github.com/sci-bots/dropbot-v3/raw/main/docs/images/png/dropbot-v3.png)](https://sci-bots.com/dropbot)
 
 The original DropBot system was developed in the [Wheeler Lab at the University of Toronto](http://microfluidics.utoronto.ca/dropbot) and is described in detail in [Fobel et al., Appl. Phys. Lett. 102, 193513 (2013); doi: 10.1063/1.4807118](http://dx.doi.org/10.1063/1.4807118).
 
