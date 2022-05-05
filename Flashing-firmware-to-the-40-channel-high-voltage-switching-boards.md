@@ -2,8 +2,8 @@ Each DropBot requires three [40-channel High Voltage Switching Boards](https://g
 
 In order to flash the bootloader and firmware, you will need an ISP programmer. You can easily make one using an [Arduino Uno and some jumper wire](https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP) or you can purchase a dedicated programmer.
 
-1. Connected the programmer to your computer and identify its COM port number using the Windows Device Manager (launch `Windows Device Manager` from the Windows start menu).
-2. Launch a terminal shell (launch `cmd` from the Windows start menu) and add `avrdude` to the system path with the following command:
+1. Connect the programmer to your computer and launch `Windows Device Manager` from the Windows start menu to identify its COM port number.
+2. Launch a terminal shell (`cmd` from the Windows start menu) and add `avrdude` to the system path with the following command:
 
 ```sh
 set PATH=%PATH%;%LOCALAPPDATA%\MicroDrop\app-3.1.3\app\share\platformio\packages\tool-avrdude
@@ -16,7 +16,10 @@ set PATH=%PATH%;%LOCALAPPDATA%\MicroDrop\app-3.1.3\app\share\platformio\packages
 cd %HOMEPATH%\Downloads
 ```
 
-5. Connect the ISP programmer to the switching board's ISP header using a 2x3 pin ribbon cable.
+5. Connect the ISP programmer to the switching board's ISP header using a 2x3 pin ribbon cable. If it is in the right orientation, the LED on the switching board will light up.
+
+![Connect ISP programmer to switching board](https://user-images.githubusercontent.com/101124703/167023960-185f7c6a-8a97-42dd-99be-73789933c068.png)
+
 6. Run the following command to set the fuses on the microcontroller (making sure to swap the COM port appropriately):
 
 ```sh
