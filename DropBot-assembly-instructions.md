@@ -7,6 +7,12 @@
 | [Switching boards](https://github.com/sci-bots/dropbot-40-channel-HV-switching-board.kicad/releases) | 3 |
 | [Pogo pin board](https://github.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/releases) | 1 |
 | [Test board](https://github.com/sci-bots/dropbot-120-channel-test-board.kicad/releases) | 1 |
+| Enclosure |  |
+| Power jack (with JST connector) |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 # How to build it
 
