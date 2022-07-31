@@ -1,4 +1,4 @@
-# What you need
+# Bill of materials
 
 <table>
 <tr>
@@ -24,23 +24,24 @@
 | Item | Count |
 |:-|:-:|
 | [Power jack (with JST connector)](https://www.amazon.com/Connector-VANDESAIL-Female-Adapter-Electrical/dp/B076HLQ4FX) | 1 |
+| [3.3V step down regulator](https://www.pololu.com/product/2857) | 1 |
+| [Heat shrink tubing (2mm)](https://www.creatroninc.com/product/heat-shrink-tubing-black/) | ~ 1cm |
 | [Micro USB jumper](https://www.amazon.ca/gp/product/B01MZBI13F) | 1 |
 | [USB cable A Male to B Male](https://www.digikey.ca/product-detail/en/cnc-tech/102-1030-BL-00100/1175-1096-ND/3064827) | 1 |
 | [Power supply](https://www.pololu.com/product/1468) | 1 |
 | [Webcam](https://www.amazon.ca/dp/B085TFF7M1) | 1 |
 | [Magic arm](https://www.smallrig.com/smallrig-universal-magic-arm-with-small-ball-head-2163.html) | 1 |
+| [Neodymium magnet, 1/4" thick, 3/8" OD](https://www.mcmaster.com/5862K117/) | 2 |
+| [Rubber feet](https://www.amazon.ca/dp/B00AJP7L7Q/) | 4 |
 | [M3x16mm 388-252](https://www.mcmaster.com/91292A115/) | 4 |
 | [M3x6mm 388-A12-1K](https://www.mcmaster.com/91290A111/) | 2 |
 | [M3x0.50 hex nut 156-010](https://www.mcmaster.com/98676A100/) | 7 |
 | [M3 M/F hex standoff 12mm](https://www.digikey.ca/en/products/detail/keystone-electronics/24338/1532139?s=N4IgTCBcDaIMwDYC0YAsc4A4kDkAiIAugL5A) | 2 |
 | [M3 F/F hex standoff 12mm](https://www.digikey.ca/product-detail/en/keystone-electronics/24434/36-24434-ND) | 2 |
 | [M3 M/F hex standoff 10mm](https://www.digikey.ca/product-detail/en/keystone-electronics/24337/36-24337-ND) | 2 |
-| [Rubber feet](https://www.amazon.ca/dp/B00AJP7L7Q/) | 4 |
-| [Neodymium magnet, 1/4" thick, 3/8" OD](https://www.mcmaster.com/5862K117/) | 2 |
 | [Self tapping screws #6 x 3/8" ](https://www.mcmaster.com/93878A146/) | 3 |
 | [M4x20mm, 90 Degree Countersink, black steel screw](https://www.mcmaster.com/91294a196/) | 4 |
-| [3.3V step down regulator](https://www.pololu.com/product/2857) | 1 |
-| [Heat shrink tubing (2mm)](https://www.creatroninc.com/product/heat-shrink-tubing-black/) | ~ 1cm |
+
 
 </td><td valign = "top">
 
@@ -56,9 +57,37 @@
 
 </td></tr> </table>
 
-# How to build it
+# Assembly instructions
+## Preparing the boards
+### Front panel
+The front panel is the board connecting the internals of the instrument to the power.
+Before it can be used, it needs to be fitted with a power jack, this is a 2-step process:
+1. Solder the JST cable to the appropriate holes i
+
+### Control board
+### High voltage switching board
 
 ## Connecting the boards
+
+First, the control board and three switching boards need to be assembled together.
+1. Position the high voltage switching boards with eeprom 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
+``` 
+Insert picture here
+```
+2. Position the high voltage switching boards with eeprom 33 and screw it to the previous board using two 12mm M3 M/F hex standoffs.
+``` 
+Insert picture here
+```
+3. Position the last switching board (eeprom 34) and screw it to the board below using two 12mm M3 F/F hex standoff.
+``` 
+Insert picture here
+```
+4. Position the control board above and screw it to the stack of switching boards using two 6mm M3 screws.
+``` 
+Insert picture here
+```
+
+Once your stack of boards is assembled, it can be connected to the front panel.
 
 ## Enclosure
 
