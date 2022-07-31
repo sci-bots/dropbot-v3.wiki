@@ -23,7 +23,8 @@
 
 | Item | Count |
 |:-|:-:|
-| [Power jack (with JST connector)](https://www.amazon.com/Connector-VANDESAIL-Female-Adapter-Electrical/dp/B076HLQ4FX) | 1 |
+| [JST SM 2-pin connector](https://www.amazon.com/Connector-VANDESAIL-Female-Adapter-Electrical/dp/B076HLQ4FX) | 1 |
+| [Power barrel connector Jack 2.10mm](https://www.digikey.ca/en/products/detail/tensility-international-corp/54-00063/6206244) | 1 |
 | [3.3V step down regulator](https://www.pololu.com/product/2857) | 1 |
 | [Heat shrink tubing (2mm)](https://www.creatroninc.com/product/heat-shrink-tubing-black/) | ~ 1cm |
 | [Micro USB jumper](https://www.amazon.ca/gp/product/B01MZBI13F) | 1 |
@@ -60,11 +61,21 @@
 # Assembly instructions
 ## Preparing the boards
 ### Front panel
+#### Connecting the power jack
 The front panel is the board connecting the internals of the instrument to the power.
 Before it can be used, it needs to be fitted with a power jack, this is a 2-step process:
-1. Solder the JST cable to the appropriate holes i
+1. Solder the JST cable to the appropriate holes on the board.
+2. Solder the other part of the JST cable to the power jack.
+
+#### Reinforcing the structural stability
+In order to prevent certain elements of the boards from coming loose or losing connection to the board, you can secure them using a hot glue gun.
+Apply glue to where the JST cable connects to the board as well as all around the mode choke leaving space to plug the boards as shown in the picture below.
+``` 
+Insert picture here
+```
 
 ### Control board
+
 ### High voltage switching board
 
 ## Connecting the boards
