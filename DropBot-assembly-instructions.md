@@ -58,6 +58,7 @@
 
 </td></tr> </table>
 
+
 # Assembly instructions
 ## Preparing the boards
 ### Front panel
@@ -71,7 +72,8 @@ Before it can be used, it needs to be fitted with a power jack, this is a 2-step
 Two elements need to be added onto the control board before it is operational.
 1. Plug the operational amplifier into the connector in U11.
 2. 3.3V step down regulator?
-#### Flashing the teensy
+
+#### Flashing the teensy chip
 
 ### High voltage switching board
 Flash the firmware to the switching boards as described [here](https://github.com/sci-bots/dropbot-v3/wiki/Flashing-firmware-to-the-40-channel-high-voltage-switching-boards).
@@ -107,8 +109,7 @@ In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is req
 5. Connect the power supply and plug the setup via USB.
 
 #### Control board firmware 
-Open the [MicroDrop environment prompt]().
-Navigate to the MicroDrop install folder:
+Open the [MicroDrop environment prompt]() and navigate to the MicroDrop install folder:
 ```
 cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app
 ```
@@ -117,8 +118,6 @@ Run the `dropbot.bin.upoad` python script to flash the firmware:
 python -m dropbot.bin.upload
 ```
 
-Now to set the UUIDs and i<sup>2</sup>c, 
-
 #### High voltage calibration
 Still in the MicroDrop environment, navigate to the notebook directory and start `jupyter-notebook`:
 ```
@@ -126,6 +125,7 @@ cd
 jupyter-notebook
 ```
 Open and run the `calibrate_hv` notebook.
+Cells 2 and 3 should be run in a loop until the error is below 0.5%.
 
 
 ### Assembling the complete board stack
