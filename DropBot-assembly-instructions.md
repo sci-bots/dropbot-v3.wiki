@@ -89,13 +89,13 @@ In order to prevent certain elements of the boards from coming loose or losing c
 Apply glue to where the JST cable connects to the board as well as all around the mode choke.<br>
 Make sure you leave space to plug the boards as shown in the picture below.
 
-![Front panel - glued choke mode](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_193456522.jpg)
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_193456522.jpg" width="800">
 
 #### Control board
 Pull thermistor F1 up to distance it from capacitor C4 and apply glue to its base to hold it in place.
 | Pull away from C4 | Glue in place to hold it |
 |-|-|
-| ![Control board - pulled up thermistor](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195502854.jpg) | ![Control board - glued thermistor](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195521033.jpg) |
+| <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195502854.jpg" width="400"> | <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195521033.jpg" width="400"> |
 
 ## Connecting the boards
 ### Writing i<sup>2</sup>c addresses and UUIDs
@@ -134,36 +134,45 @@ assign_uuid(uuid_, i2c_address=81)
 ### Assembling the complete board stack
 
 First, the control board and three switching boards need to be assembled together.
-1. Position the high voltage switching boards with i<sup>2</sup>c address 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
-``` 
-Insert picture here
-```
-2. Position the high voltage switching boards with i<sup>2</sup>c address 33 and screw it to the previous board using two 12mm M3 M/F hex standoffs.
-``` 
-Insert picture here
-```
-3. Position the last switching board (i<sup>2</sup>c address 34) and screw it to the board below using two 12mm M3 F/F hex standoff.
-``` 
-Insert picture here
-```
-4. Position the control board above and screw it to the stack of switching boards using two 6mm M3 screws.
-``` 
-Insert picture here
-```
+
+Position the high voltage switching boards with i<sup>2</sup>c address 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_201659748.jpg" width="500">
+
+Position the high voltage switching boards with i<sup>2</sup>c address 33 and screw it to the previous board using two 12mm M3 M/F hex standoffs.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_202619290.jpg" width="500">
+
+Position the last switching board (i<sup>2</sup>c address 34) and screw it to the board below using two 12mm M3 F/F hex standoff.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_202700260.jpg" width="500">
+
+Position the control board above and screw it to the stack of switching boards using two 6mm M3 screws.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_202731747.jpg" width="500">
 
 Once your stack of boards is assembled, it can be connected to the front panel.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/Front%20panel%20with%20labels.jpg" width="500">
 
 ## Enclosure
 ### Main body
 1. Start by disconnecting the power jack from the 2-pin connector and affix it to the dedicated circular opening on the side of the enclosure.
-``` 
-Insert picture here
-```
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192803067.jpg" width="350">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192556464.jpg" width="350">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192655716.jpg" width="350">
+
 2. Place the [stack of boards](#assembling-the-complete-board-stack) you assembled previously inside the enclosure and use three 3/8 self tapping screws  to secure it to the enclosure through the holes in the switching board brackets.
-``` 
-Insert picture here
-```
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200211801.jpg" width="682">
+
+| Socket 1 | Socket 2 | Socket 3 |
+| - | - | - |
+|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200231355.jpg" width="200">|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200255853.jpg" width="200">|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200302027.jpg" width="200">|
+|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200440907.jpg" width="200">|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200446743.jpg" width="200">|<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200449386.jpg" width="200">|
+
 3. Reconnect the power jack to the front panel and tuck the JST cable inside the space between the front panel and the control board.
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200458087.jpg" width="341">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200805728.jpg" width="341">
 
 ### Cover
 **Complete this part with a DropBot in front of you**
@@ -178,9 +187,7 @@ Launch MicroDrop and make sure your DropBot is connected properly (green backgro
 Insert picture here
 ```
 Click `Tools`, then `DropBot` and `Run all on-board self-tests`.
-``` 
-Insert picture here
-```
+
 *Note: You can also run a specific test only by clicking `On-board self-tests` and selecting one from the list.* 
 
 MicroDrop will generate a report once all tests are completed. Make sure to check that:
