@@ -91,7 +91,7 @@ Insert picture here
 
 ## Connecting the boards
 ### Writing eeprom addresses and UUIDs
-| Board | i^2^c address | UUID |
+| Board | i<sup>2</sup>c address | UUID |
 | - | :-: | - |
 | Control board | 31 | Pre-programmed |
 | Switching board | 32-34 | User-defined |
