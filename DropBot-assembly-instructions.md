@@ -206,9 +206,9 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 ### Closing the case
 Finally, close the instrument by connecting the pogo pin board (cover) to the front panel (main body) and seal the instrument with four 20mm M4 screws.
 
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200628198.jpg" width="300">
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200736182.jpg" width="300">
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200901990.jpg" width="300">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200628198.jpg" width="250">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200736182.jpg" width="250">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200901990.jpg" width="250">
 
 
 # Testing procedure
