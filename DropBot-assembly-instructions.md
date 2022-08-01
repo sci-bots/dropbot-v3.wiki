@@ -120,6 +120,12 @@ python -m dropbot.bin.upload
 Now to set the UUIDs and i<sup>2</sup>c, 
 
 #### High voltage calibration
+Still in the MicroDrop environment, navigate to the notebook directory and start `jupyter-notebook`:
+```
+cd 
+jupyter-notebook
+```
+Open and run the `calibrate_hv` notebook.
 
 
 ### Assembling the complete board stack
@@ -145,6 +151,9 @@ Insert picture here
 Once your stack of boards is assembled, it can be connected to the front panel.
 
 ## Enclosure
+### Main body
+
+### Cover
 
 # Testing procedure
 
