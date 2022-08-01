@@ -36,8 +36,8 @@
 | [Neodymium magnet, 1/4" thick, 3/8" OD](https://www.mcmaster.com/5862K117/) | 2 |
 | [Rubber feet](https://www.amazon.ca/dp/B00AJP7L7Q/) | 4 |
 | [M3x16mm 388-252](https://www.mcmaster.com/91292A115/) | 4 |
-| [M3x6mm 388-A12-1K](https://www.mcmaster.com/91290A111/) | 2 |
-| [M3x0.50 hex nut 156-010](https://www.mcmaster.com/98676A100/) | 7 |
+| [M3x6mm 388-A12-1K](https://www.mcmaster.com/91290A111/) | 6 |
+| [M3x0.50 hex nut 156-010](https://www.mcmaster.com/98676A100/) | 6 |
 | [M3 M/F hex standoff 12mm](https://www.digikey.ca/en/products/detail/keystone-electronics/24338/1532139?s=N4IgTCBcDaIMwDYC0YAsc4A4kDkAiIAugL5A) | 2 |
 | [M3 F/F hex standoff 12mm](https://www.digikey.ca/product-detail/en/keystone-electronics/24434/36-24434-ND) | 2 |
 | [M3 M/F hex standoff 10mm](https://www.digikey.ca/product-detail/en/keystone-electronics/24337/36-24337-ND) | 2 |
@@ -49,9 +49,9 @@
 
 | Item | Count |
 |:-|:-:|
-| [Device spacer]() | 1 | Machined / 3D printed |
+| [Device spacer]() | 4 | Machined / 3D printed |
 | [Base plate]() | 1 | Machined / 3D printed |
-| [Base plate standoffs]() | 8 | Machined / 3D printed |
+| [Base plate standoff]() | 1 | Machined / 3D printed |
 | [Chip guide]() | 1 | Machined / 3D printed |
 | [Switching board bracket (L)]() | 1 | Machined / 3D printed |
 | [Switching board bracket (R)]() | 1 | Machined / 3D printed |
@@ -68,13 +68,18 @@ Before it can be used, it needs to be fitted with a power jack, this is a 2-step
 1. Solder the JST cable to 12V and GND in P10.
 2. Solder the other part of the JST cable to the power jack.
 
+Once, this is done, connect the 3.3V step down regulator in U2.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_193446776.jpg" width="600">
+
 If necessary, cut any metal pins sticking out the back of the board and cover it in kapton tape to electrically insulate it from the enclosure.
 
 ### Control board
 #### Hardware
-Two elements need to be added onto the control board before it is operational.
-1. Plug the operational amplifier into the connector in U11.
-2. 3.3V step down regulator?
+Plug the operational amplifier into the connector in U11.
+<br>
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_194418311.jpg" width="400">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_194158249.jpg" width="400">
 
 #### Firmware (teensy chip)
 Connect the control board to the computer via USB.
@@ -113,6 +118,9 @@ In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is req
 3. *Optional - The control board and switching board can be screwed together to help keep them connected*.
 4. Assemble the pogo pin cover as described [here](#enclosure) and plug it into connectors P3, P5 and P7 on top of the front panel.
 5. Connect the power supply and plug the setup via USB.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_201907967.jpg" width="400">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_202124240.jpg" width="400">
 
 #### High voltage calibration
 Open the [MicroDrop environment prompt](https://github.com/sci-bots/microdrop/wiki/Setting-up-MicroDrop-development-environment) and navigate to the `notebook` directory inside the MicroDrop install folder:
@@ -176,28 +184,32 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200805728.jpg" width="341">
 
 ### Cover
-Apply kapton tape to the inside of the cover with which the pogo pin board is going to be in contact.
-
+1. Apply kapton tape to the inside of the cover with which the pogo pin board is going to be in contact.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191101488.jpg" width="400">
 
-Place four 16mm M3 screws in the cover (one in each of the inner holes) and slide the pogo pin board onto the screws.
+2. Place four 16mm M3 screws in the cover (one in each of the inner holes) and slide the pogo pin board onto the screws.
 
 | Exterior | Interior |
 | - | - |
 | <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192048481.jpg" width="300"> | <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192108247.jpg" width="300"> |
 
-Place one cylindrical spacer on each of the screws.
+3. Place one cylindrical spacer on each of the screws.
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192134964.jpg" width="400">
 
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191134964.jpg" width="400">
+4. Position the slide guide on top of the pogo pin board with the flat side facing away from it.
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192148848.jpg" width="400">
 
-Position the slide guide on top of the pogo pin board with the flat side facing away from it.
-
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191148848.jpg" width="400">
-
-Place a M3 hex nut in each of the nut traps on the base plate then attach it to the cover by screwing the four M3 screws into the nuts.
-
+5. Place a M3 hex nut in each of the nut traps on the base plate then attach it to the cover by screwing the four M3 screws into the nuts.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191921106.jpg" width="400">
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191140310.jpg" width="400">
+
+### Closing the case
+Finally, close the instrument by connecting the pogo pin board (cover) to the front panel (main body) and seal the instrument with four 20mm M4 screws.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200628198.jpg" width="300">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200736182.jpg" width="300">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200901990.jpg" width="300">
+
 
 # Testing procedure
 For all testing steps, connect the DropBot to a 12V power supply and then plug it to a computer via USB.<br>
