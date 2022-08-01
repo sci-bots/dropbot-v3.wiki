@@ -73,20 +73,23 @@ Two elements need to be added onto the control board before it is operational.
 1. Plug the operational amplifier into the connector in U11.
 2. 3.3V step down regulator?
 
-#### Flashing the teensy chip
+#### Firmware (teensy chip)
+Connect the control board to the computer via USB.
+Navigate to `%LOCALAPPDATA%\MicroDrop\app-3.1.3\app` and run `dropbot-upload.exe`.
 
 ### High voltage switching board
-Flash the firmware to the switching boards as described [here](https://github.com/sci-bots/dropbot-v3/wiki/Flashing-firmware-to-the-40-channel-high-voltage-switching-boards).
+Flash the firmware onto the switching boards as described [here](https://github.com/sci-bots/dropbot-v3/wiki/Flashing-firmware-to-the-40-channel-high-voltage-switching-boards).
 
 ### Reinforcing the structural stability
 In order to prevent certain elements of the boards from coming loose or losing connection to the board, you can secure them using a hot glue gun.
 #### Front panel
-Apply glue to where the JST cable connects to the board as well as all around the mode choke leaving space to plug the boards as shown in the picture below.
+Apply glue to where the JST cable connects to the board as well as all around the mode choke.<br>
+Make sure you leave space to plug the boards as shown in the picture below.
 ``` 
 Insert picture here
 ```
 #### Control board
-Pull the thermistor F1 up to distance it from the capacitor C4 and apply glue to the base to hold it in place.
+Pull thermistor F1 up to distance it from capacitor C4 and apply glue to its base to hold it in place.
 ``` 
 Insert picture here
 ```
@@ -102,39 +105,28 @@ Insert picture here
 
 #### Setup
 In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is required.
-1. Plug the control board into the P1 connector on the front panel.
-2. Plug one of the switching boards into the P2 connector on the front panel.
+1. Plug the control board into connector P1 on the front panel.
+2. Plug one of the switching boards into connector P2 on the front panel.
 3. *Optional - The control board and switching board can be screwed together to help keep them connected*.
 4. Assemble the pogo pin cover as described [here](#enclosure) and plug it into connectors P3, P5 and P7 on top of the front panel.
 5. Connect the power supply and plug the setup via USB.
 
-#### Control board firmware 
-Open the [MicroDrop environment prompt](https://github.com/sci-bots/microdrop/wiki/Setting-up-MicroDrop-development-environment) and navigate to the MicroDrop install folder:
-```
-cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app
-```
-Run the `dropbot.bin.upoad` python script to flash the firmware:
-```
-python -m dropbot.bin.upload
-```
-
 #### High voltage calibration
-Still in the MicroDrop environment, navigate to the notebook directory and start `jupyter-notebook`:
+Open the [MicroDrop environment prompt](https://github.com/sci-bots/microdrop/wiki/Setting-up-MicroDrop-development-environment) and navigate to the `notebook` directory inside the MicroDrop install folder:
 ```
 cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app\notebook
-jupyter-notebook
 ```
-Open and run the `calibrate_hv` notebook:
+Start `jupyter-notebook` then open and run the `calibrate_hv` notebook:
 * Cells 2 and 3 should be run in a loop until the error is below 1%.
 * Make sure the max voltage is at least 140V.
 
 #### Assign UUIDs
-Now open the `assign_uuid` notebook and write a UUID in cell 3.
+Now open the `assign_uuid` notebook and write a UUID in cell 3 then run the notebook.
 ```
-uuid_ = uuid.UUID('<**Write UUID here>')
+uuid_ = uuid.UUID('<Write UUID here>')
 assign_uuid(uuid_, i2c_address=81)
 ```
-*Note: The UUID can be changed later, it just has to be set to prevent `get_info()` from throwing an error*
+*Note: The UUID can be changed later, it just has to be set to prevent `get_info()` from throwing an error.*
 
 ### Assembling the complete board stack
 
@@ -164,7 +156,12 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 ### Cover
 
 # Testing procedure
+For all testing steps, connect the DropBot to a 12V power supply and then plug it to a computer via USB.<br>
+Insert the [test board](https://github.com/sci-bots/dropbot-v3/wiki/DropBot-Test-Board) into the chip guide before starting the testing procedure.
 
 ## Initial testing
+Launch MicroDrop and make sure your DropBot is connected properly (green background).
+Click `Tools`, then `DropBot`
+
 
 ## Stress test
