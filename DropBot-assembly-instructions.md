@@ -124,7 +124,7 @@ Insert picture here
 
 Once your stack of boards is assembled, it can be connected to the front panel.
 
-## Enclosure
+## [create an anchor](#anchors-in-markdown)
 
 # Testing procedure
 
