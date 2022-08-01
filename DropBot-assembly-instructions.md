@@ -75,6 +75,10 @@ Insert picture here
 ```
 
 ### Control board
+Two elements need to be added onto the control board before it is operational.
+1. Plug the operational amplifier into the connector in U11.
+2. 
+
 
 ### High voltage switching board
 
