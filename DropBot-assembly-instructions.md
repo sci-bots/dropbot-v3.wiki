@@ -17,7 +17,7 @@
 | [Switching boards](https://github.com/sci-bots/dropbot-40-channel-HV-switching-board.kicad/releases) | 3 |
 | [Pogo pin board](https://github.com/sci-bots/dropbot-120-channel-pogo-pin-board.kicad/releases) | 1 |
 | [Test board](https://github.com/sci-bots/dropbot-120-channel-test-board.kicad/releases) | 1 |
-| [Enclosure]() | 1 |
+| [Enclosure](https://github.com/sci-bots/dropbot-v3/tree/main/hardware/Enclosure) | 1 |
 
 </td><td valign = "top">
 
