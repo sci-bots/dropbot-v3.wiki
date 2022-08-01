@@ -121,7 +121,7 @@ python -m dropbot.bin.upload
 #### High voltage calibration
 Still in the MicroDrop environment, navigate to the notebook directory and start `jupyter-notebook`:
 ```
-cd 
+cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app\notebook
 jupyter-notebook
 ```
 Open and run the `calibrate_hv` notebook.
