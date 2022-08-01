@@ -68,7 +68,7 @@ Before it can be used, it needs to be fitted with a power jack, this is a 2-step
 1. Solder the JST cable to 12V and GND in P10.
 2. Solder the other part of the JST cable to the power jack.
 
-If necessary, cut any metal pins sticking out the back of the board and cover it 
+If necessary, cut any metal pins sticking out the back of the board and cover it in kapton tape to electrically insulate it from the enclosure.
 
 ### Control board
 #### Hardware
@@ -88,14 +88,14 @@ In order to prevent certain elements of the boards from coming loose or losing c
 #### Front panel
 Apply glue to where the JST cable connects to the board as well as all around the mode choke.<br>
 Make sure you leave space to plug the boards as shown in the picture below.
-``` 
-Insert picture here
-```
+
+![Front panel - glued choke mode](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_193456522.jpg)
+
 #### Control board
 Pull thermistor F1 up to distance it from capacitor C4 and apply glue to its base to hold it in place.
-``` 
-Insert picture here
-```
+| Pull away from C4 | Glue in place to hold it |
+|-|-|
+| ![Control board - pulled up thermistor](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195502854.jpg) | ![Control board - glued thermistor](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_195521033.jpg) |
 
 ## Connecting the boards
 ### Writing i<sup>2</sup>c addresses and UUIDs
