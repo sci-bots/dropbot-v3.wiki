@@ -183,10 +183,16 @@ Insert the [test board](https://github.com/sci-bots/dropbot-v3/wiki/DropBot-Test
 
 ## Initial testing
 Launch MicroDrop and make sure your DropBot is connected properly (green background).
-``` 
-Insert picture here
-```
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/MicroDrop%20screenshots/DropBot%20status%20-%20green.png" width="400">
+
+
 Click `Tools`, then `DropBot` and `Run all on-board self-tests`.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/MicroDrop%20screenshots/Tools.png" width="200">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/MicroDrop%20screenshots/Tools%20 - Dropbot.png" width="200">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/MicroDrop%20screenshots/Tools%20 - Dropbot - Tests.png" width="200">
+
 
 *Note: You can also run a specific test only by clicking `On-board self-tests` and selecting one from the list.* 
 
