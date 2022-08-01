@@ -176,7 +176,28 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200805728.jpg" width="341">
 
 ### Cover
-**Complete this part with a DropBot in front of you**
+Apply kapton tape to the inside of the cover with which the pogo pin board is going to be in contact.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191101488.jpg" width="400">
+
+Place four 16mm M3 screws in the cover (one in each of the inner holes) and slide the pogo pin board onto the screws.
+
+| Exterior | Interior |
+| - | - |
+| <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192048481.jpg" width="300"> | <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192108247.jpg" width="300"> |
+
+Place one cylindrical spacer on each of the screws.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191134964.jpg" width="400">
+
+Position the slide guide on top of the pogo pin board with the flat side facing away from it.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191148848.jpg" width="400">
+
+Place a M3 hex nut in each of the nut traps on the base plate then attach it to the cover by screwing the four M3 screws into the nuts.
+
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191921106.jpg" width="400">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_191140310.jpg" width="400">
 
 # Testing procedure
 For all testing steps, connect the DropBot to a 12V power supply and then plug it to a computer via USB.<br>
