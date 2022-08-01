@@ -124,9 +124,17 @@ Still in the MicroDrop environment, navigate to the notebook directory and start
 cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app\notebook
 jupyter-notebook
 ```
-Open and run the `calibrate_hv` notebook.
-Cells 2 and 3 should be run in a loop until the error is below 0.5%.
+Open and run the `calibrate_hv` notebook:
+* Cells 2 and 3 should be run in a loop until the error is below 1%.
+* Make sure the max voltage is at least 140V.
 
+#### Assign UUIDs
+Now open the `assign_uuid` notebook and write a UUID in cell 3.
+```
+uuid_ = uuid.UUID('<**Write UUID here>')
+assign_uuid(uuid_, i2c_address=81)
+```
+*Note: The UUID can be changed later, it just has to be set to prevent `get_info()` from throwing an error*
 
 ### Assembling the complete board stack
 
