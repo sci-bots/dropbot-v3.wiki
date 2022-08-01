@@ -27,6 +27,7 @@
 | [Power barrel connector Jack 2.10mm](https://www.digikey.ca/en/products/detail/tensility-international-corp/54-00063/6206244) | 1 |
 | [3.3V step down regulator](https://www.pololu.com/product/2857) | 1 |
 | [Heat shrink tubing (2mm)](https://www.creatroninc.com/product/heat-shrink-tubing-black/) | ~ 1cm |
+| [Kapton tape](https://www.digikey.com/en/products/detail/3m-tc/1-2-5-5413/2649780) | ~ 70cm |
 | [Micro USB jumper](https://www.amazon.ca/gp/product/B01MZBI13F) | 1 |
 | [USB cable A Male to B Male](https://www.digikey.ca/product-detail/en/cnc-tech/102-1030-BL-00100/1175-1096-ND/3064827) | 1 |
 | [Power supply](https://www.pololu.com/product/1468) | 1 |
@@ -66,6 +67,8 @@ The front panel is the board connecting the internals of the instrument to the p
 Before it can be used, it needs to be fitted with a power jack, this is a 2-step process:
 1. Solder the JST cable to 12V and GND in P10.
 2. Solder the other part of the JST cable to the power jack.
+
+If necessary, cut any metal pins sticking out the back of the board and cover it 
 
 ### Control board
 #### Hardware
@@ -152,8 +155,18 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 
 ## Enclosure
 ### Main body
+1. Start by disconnecting the power jack from the 2-pin connector and affix it to the dedicated circular opening on the side of the enclosure.
+``` 
+Insert picture here
+```
+2. Place the [stack of boards](#assembling-the-complete-board-stack) you assembled previously inside the enclosure and use three 3/8 self tapping screws  to secure it to the enclosure through the holes in the switching board brackets.
+``` 
+Insert picture here
+```
+3. Reconnect the power jack to the front panel and tuck the JST cable inside the space between the front panel and the control board.
 
 ### Cover
+**Complete this part with a DropBot in front of you**
 
 # Testing procedure
 For all testing steps, connect the DropBot to a 12V power supply and then plug it to a computer via USB.<br>
@@ -176,7 +189,7 @@ MicroDrop will generate a report once all tests are completed. Make sure to chec
 * All 120 channels pass with capacitance values roughly following a normal distribution centered around 10pF
 
 ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_1.png) |  ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_2.png)
-:-------------------------:|:-------------------------:
+:-:|:-:
 ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_3.png) |  ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_4.png)
 
 ## Stress test
