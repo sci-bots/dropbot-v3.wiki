@@ -161,7 +161,34 @@ Insert the [test board](https://github.com/sci-bots/dropbot-v3/wiki/DropBot-Test
 
 ## Initial testing
 Launch MicroDrop and make sure your DropBot is connected properly (green background).
-Click `Tools`, then `DropBot`
+``` 
+Insert picture here
+```
+Click `Tools`, then `DropBot` and `Run all on-board self-tests`.
+``` 
+Insert picture here
+```
+*Note: You can also run a specific test only by clicking `On-board self-tests` and selecting one from the list.* 
 
+MicroDrop will generate a report once all tests are completed. Make sure to check that 
+<table>
+<tr>
+<td width="50%">
+![](https://...Dark.png)
+</td>
+<td width="50%">
+![](https://...Dark.png)
+</td>
+</tr>
+</table>
 
 ## Stress test
+Once you confirmed you DropBot is functional, it is important to verify that it can sustain prolonged use.
+To this end, open the [MicroDrop environment prompt](https://github.com/sci-bots/microdrop/wiki/Setting-up-MicroDrop-development-environment) and navigate to the `notebook` directory inside the MicroDrop install folder:
+```
+cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app\notebook
+```
+Start `jupyter-notebook` then open and run the `stress_test` notebook.
+This notebook will run for several hours and can cause your DropBot to get quite hot, make sure no flammable material is in contact with the instrument and do not let the test run unattended.
+
+*Note: This test can be stopped at any time and does not produce a report upon completion.*
