@@ -67,9 +67,11 @@ Before it can be used, it needs to be fitted with a power jack, this is a 2-step
 2. Solder the other part of the JST cable to the power jack.
 
 ### Control board
+#### Hardware
 Two elements need to be added onto the control board before it is operational.
 1. Plug the operational amplifier into the connector in U11.
 2. 3.3V step down regulator?
+#### Flashing the teensy
 
 ### High voltage switching board
 Flash the firmware to the switching boards as described [here](https://github.com/sci-bots/dropbot-v3/wiki/Flashing-firmware-to-the-40-channel-high-voltage-switching-boards).
@@ -88,6 +90,19 @@ Insert picture here
 ```
 
 ## Connecting the boards
+### Writing eeprom addresses and UUIDs
+| Board | eeprom | UUID |
+| - | :-: | - |
+| Control board | 31 | Pre-programmed |
+| Switching board | 32-34 | User-defined |
+| Front panel | 81 | User-defined |
+| Pogo pin board | - | User-defined |
+
+In order to write the eeprom addresses and UUIDs, a minimal setup is required.
+1. Plug the control board into the P1 connector on the front panel.
+2. Plug one of the switching boards into the P2 connector on the front panel.
+3. *Optional - The control board and switching board can be screwed together to help keep them connected*.
+4. Assemble the pogo pin cover as described [here](https://github.com/sci-bots/dropbot-v3/wiki/DropBot-assembly-instructions/_edit#enclosure).
 
 First, the control board and three switching boards need to be assembled together.
 1. Position the high voltage switching boards with eeprom 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
