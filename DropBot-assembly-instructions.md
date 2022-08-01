@@ -98,6 +98,7 @@ Insert picture here
 | Pogo pin board | - | User-defined |
 | Front panel | 81 | User-defined |
 
+#### Setup
 In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is required.
 1. Plug the control board into the P1 connector on the front panel.
 2. Plug one of the switching boards into the P2 connector on the front panel.
@@ -105,7 +106,10 @@ In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is req
 4. Assemble the pogo pin cover as described [here](#enclosure) and plug it into connectors P3, P5 and P7 on top of the front panel.
 5. Connect the power supply and plug the setup via USB.
 
-Now to set the UUIDs and i<sup>2</sup>c
+#### Control board firmware 
+Now to set the UUIDs and i<sup>2</sup>c, 
+
+#### High voltage calibration
 
 
 ### Assembling the complete board stack
