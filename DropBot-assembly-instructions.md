@@ -61,26 +61,31 @@
 # Assembly instructions
 ## Preparing the boards
 ### Front panel
-#### Connecting the power jack
 The front panel is the board connecting the internals of the instrument to the power.
 Before it can be used, it needs to be fitted with a power jack, this is a 2-step process:
-1. Solder the JST cable to the appropriate holes on the board.
+1. Solder the JST cable to 12V and GND in P10.
 2. Solder the other part of the JST cable to the power jack.
-
-#### Reinforcing the structural stability
-In order to prevent certain elements of the boards from coming loose or losing connection to the board, you can secure them using a hot glue gun.
-Apply glue to where the JST cable connects to the board as well as all around the mode choke leaving space to plug the boards as shown in the picture below.
-``` 
-Insert picture here
-```
 
 ### Control board
 Two elements need to be added onto the control board before it is operational.
 1. Plug the operational amplifier into the connector in U11.
-2. 
-
+2. 3.3V step down regulator?
 
 ### High voltage switching board
+Flash the firmware to the switching boards as described [here](https://github.com/sci-bots/dropbot-v3/wiki/Flashing-firmware-to-the-40-channel-high-voltage-switching-boards).
+
+### Reinforcing the structural stability
+In order to prevent certain elements of the boards from coming loose or losing connection to the board, you can secure them using a hot glue gun.
+#### Front panel
+Apply glue to where the JST cable connects to the board as well as all around the mode choke leaving space to plug the boards as shown in the picture below.
+``` 
+Insert picture here
+```
+#### Control board
+Pull the thermistor F1 up to distance it from the capacitor C4 and apply glue to the base to hold it in place.
+``` 
+Insert picture here
+```
 
 ## Connecting the boards
 
