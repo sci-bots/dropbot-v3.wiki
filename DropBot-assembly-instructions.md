@@ -107,6 +107,16 @@ In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is req
 5. Connect the power supply and plug the setup via USB.
 
 #### Control board firmware 
+Open the [MicroDrop environment prompt]().
+Navigate to the MicroDrop install folder:
+```
+cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app
+```
+Run the `dropbot.bin.upoad` python script to flash the firmware:
+```
+python -m dropbot.bin.upload
+```
+
 Now to set the UUIDs and i<sup>2</sup>c, 
 
 #### High voltage calibration
