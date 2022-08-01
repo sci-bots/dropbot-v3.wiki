@@ -170,17 +170,14 @@ Insert picture here
 ```
 *Note: You can also run a specific test only by clicking `On-board self-tests` and selecting one from the list.* 
 
-MicroDrop will generate a report once all tests are completed. Make sure to check that 
-<table>
-<tr>
-<td width="50%">
-![](https://...Dark.png)
-</td>
-<td width="50%">
-![](https://...Dark.png)
-</td>
-</tr>
-</table>
+MicroDrop will generate a report once all tests are completed. Make sure to check that:
+* The measured and target voltages match (linear curve) and have a RMS error below 1%
+* No shorts were detected
+* All 120 channels pass with capacitance values roughly following a normal distribution centered around 10pF
+
+![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_1.png) |  ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_2.png)
+:-------------------------:|:-------------------------:
+![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_3.png) |  ![](https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/png/results-summary_4.png)
 
 ## Stress test
 Once you confirmed you DropBot is functional, it is important to verify that it can sustain prolonged use.
