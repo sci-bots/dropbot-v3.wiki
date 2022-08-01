@@ -90,7 +90,7 @@ Insert picture here
 ```
 
 ## Connecting the boards
-### Writing eeprom addresses and UUIDs
+### Writing i<sup>2<\sup>c addresses and UUIDs
 | Board | i<sup>2</sup>c address | UUID |
 | - | :-: | - |
 | Control board | 31 | Pre-programmed |
@@ -98,28 +98,28 @@ Insert picture here
 | Pogo pin board | - | User-defined |
 | Front panel | 81 | User-defined |
 
-In order to write the eeprom addresses and UUIDs, a minimal setup is required.
+In order to write the i<sup>2<\sup>c addresses and UUIDs, a minimal setup is required.
 1. Plug the control board into the P1 connector on the front panel.
 2. Plug one of the switching boards into the P2 connector on the front panel.
 3. *Optional - The control board and switching board can be screwed together to help keep them connected*.
 4. Assemble the pogo pin cover as described [here](#enclosure) and plug it into connectors P3, P5 and P7 on top of the front panel.
 5. Connect the power supply and plug the setup via USB.
 
-Now to set the UUIDs and eeprom
+Now to set the UUIDs and i<sup>2<\sup>c
 
 
 ### Assembling the complete board stack
 
 First, the control board and three switching boards need to be assembled together.
-1. Position the high voltage switching boards with eeprom 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
+1. Position the high voltage switching boards with i<sup>2<\sup>c address 32 and screw it to the brackets using two 6mm M3 screws at the bottom and two 10mm M3 M/F hex standoffs on top.
 ``` 
 Insert picture here
 ```
-2. Position the high voltage switching boards with eeprom 33 and screw it to the previous board using two 12mm M3 M/F hex standoffs.
+2. Position the high voltage switching boards with i<sup>2<\sup>c address 33 and screw it to the previous board using two 12mm M3 M/F hex standoffs.
 ``` 
 Insert picture here
 ```
-3. Position the last switching board (eeprom 34) and screw it to the board below using two 12mm M3 F/F hex standoff.
+3. Position the last switching board (i<sup>2<\sup>c address 34) and screw it to the board below using two 12mm M3 F/F hex standoff.
 ``` 
 Insert picture here
 ```
