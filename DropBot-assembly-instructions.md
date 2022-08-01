@@ -109,7 +109,7 @@ In order to write the i<sup>2</sup>c addresses and UUIDs, a minimal setup is req
 5. Connect the power supply and plug the setup via USB.
 
 #### Control board firmware 
-Open the [MicroDrop environment prompt]() and navigate to the MicroDrop install folder:
+Open the [MicroDrop environment prompt](https://github.com/sci-bots/microdrop/wiki/Setting-up-MicroDrop-development-environment) and navigate to the MicroDrop install folder:
 ```
 cd %LOCALAPPDATA%\MicroDrop\app-3.1.3\app
 ```
