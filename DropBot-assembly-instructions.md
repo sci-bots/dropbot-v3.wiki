@@ -161,6 +161,7 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192803067.jpg" width="250">
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192556464.jpg" width="250">
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192655716.jpg" width="250">
+<br>
 
 2. Place the [stack of boards](#assembling-the-complete-board-stack) you assembled previously inside the enclosure and use three 3/8 self tapping screws  to secure it to the enclosure through the holes in the switching board brackets.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_200211801.jpg" width="682">
