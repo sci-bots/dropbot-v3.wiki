@@ -95,7 +95,7 @@ Insert picture here
 | - | :-: | - |
 | Control board | 31 | Pre-programmed |
 | Switching board | 32-34 | User-defined |
-| Pogo pin board | - | User-defined |
+| Pogo pin board | 80 | User-defined |
 | Front panel | 81 | User-defined |
 
 #### Setup
