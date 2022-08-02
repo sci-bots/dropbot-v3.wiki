@@ -50,9 +50,9 @@
 | Item | Count |
 |:-|:-:|
 | [Device spacer]() | 4 | Machined / 3D printed |
-| [Base plate]() | 1 | Machined / 3D printed |
+| [Base plate](https://github.com/sci-bots/dropbot-v3/blob/main/docs/step%20files/inner%20parts/base%20plate%20v6%20v7.step) | 1 | Machined / 3D printed |
 | [Base plate standoff]() | 1 | Machined / 3D printed |
-| [Chip guide]() | 1 | Machined / 3D printed |
+| [Chip guide](https://github.com/sci-bots/dropbot-v3/blob/main/docs/step%20files/inner%20parts/Chip%20Guide%20-%20W115.809%20x%20D92.555%20x%20H3.175%20mm%20v8%20v7.step) | 1 | Machined / 3D printed |
 | [Switching board bracket (L)]() | 1 | Machined / 3D printed |
 | [Switching board bracket (R)]() | 1 | Machined / 3D printed |
 | [Webcam mount]() | 1 | Machined / 3D printed |
