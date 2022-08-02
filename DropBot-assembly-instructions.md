@@ -168,7 +168,7 @@ Once your stack of boards is assembled, it can be connected to the front panel.
 1. Start by disconnecting the power jack from the 2-pin connector and affix it to the dedicated circular opening on the side of the enclosure.
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192803067.jpg" width="250">
 <img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192556464.jpg" width="250">
-<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192655716.jpg" width="250">
+<img src="https://github.com/sci-bots/dropbot-v3/blob/main/docs/images/jpg/Assembly%20pictures/PXL_20220801_192655716_crop.jpg" width="250">
 <br>
 
 2. Place the [stack of boards](#assembling-the-complete-board-stack) you assembled previously inside the enclosure and use three 3/8 self tapping screws  to secure it to the enclosure through the holes in the switching board brackets.
