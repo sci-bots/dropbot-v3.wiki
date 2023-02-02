@@ -39,7 +39,7 @@ The main requirements for chips compatible with the DropBot `DB3-120` are:
  
 ![Feedback to top plate Connection](https://user-images.githubusercontent.com/28737013/216444937-fbab4552-e0e9-4529-8f2c-4396f73bd5f9.PNG)
 
- - The conductive tape (Some examples tapes that work well as a double stack: [Copper tape](https://www.digikey.ca/en/products/detail/3m/1182-1-4-x18yd/3863738), [XYZ Conductive tape](https://www.digikey.ca/en/products/detail/9712XYZ/3M156178-ND/3837453?itemSeq=386949111) will electrically connect the top plate to the `FB` pins while also mechanically holding the top and bottom plates together.
+ - The conductive tape (Some examples tapes that work well as a double stack: [Copper tape](https://www.digikey.ca/en/products/detail/3m/1182-1-4-x18yd/3863738), [XYZ Conductive tape](https://www.digikey.ca/en/products/detail/9712XYZ/3M156178-ND/3837453?itemSeq=386949111)) will electrically connect the top plate to the `FB` pins while also mechanically holding the top and bottom plates together.
 
 **Note: The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
 "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", and "OPTIONAL" in this document
