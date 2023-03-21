@@ -1,6 +1,6 @@
 # DropBot v3
 
-This wiki contains documentation for the DropBot Digital Microfluidics (DMF) automation system. This is the latest generation DropBot instrument (v3) which makes many improvements over the previous hardware. These systems are available for purchase from [Sci-Bots](https://sci-bots.com/dropbot).
+This wiki contains documentation for the DropBot Digital Microfluidics (DMF) automation system. This is the latest generation DropBot instrument (v3) which makes many improvements over the previous hardware. These systems are available for purchase from [Sci-Bots](https://sci-bots.com/products/dropbot-v3-0-120-channel).
 
 [![DropBot v3](https://github.com/sci-bots/dropbot-v3/raw/main/docs/images/png/dropbot-v3.png)](https://sci-bots.com/products/dropbot-v3-0-120-channel)
 
@@ -10,4 +10,4 @@ All hardware and software are open-source, subject to the [BSD-3-Clause license]
 
 If you have questions or feedback or would like to collaborate on the development of this project, please join our [community forum](https://forum.sci-bots.com). New users should checkout the [User Guide](https://github.com/sci-bots/dropbot-v3/wiki/UserGuide). If you're having problems with your DropBot, checkout the [Troubleshooting Guide](https://github.com/sci-bots/dropbot-v3/wiki/Troubleshooting).
 
-[![Sci-Bots logo](https://github.com/sci-bots/dropbot-v3/raw/main/docs/images/png/sci-bots-logo.png)](https://sci-bots.com/dropbot)
+[![Sci-Bots logo](https://github.com/sci-bots/dropbot-v3/raw/main/docs/images/png/sci-bots-logo.png)](https://sci-bots.com)
